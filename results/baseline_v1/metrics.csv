@@ -1,0 +1,17 @@
+field,cases,agreement
+gsd_gap,60,0.683
+cbp_gap,115,0.87
+hcc37_supported,57,0.772
+ckd_coded,36,0.5
+ckd_finding,42,0.286
+ckd_suspect_uncoded,131,0.931
+dq_any,131,0.733
+alert_critical,131,0.985
+hyperglycemia_stale,131,0.969
+ked_gap,71,0.803
+eed_gap,60,0.75
+retinopathy_finding,21,0.286
+dm_albuminuria_uncoded,131,0.992
+icd10_exact_match,131,0.359
+hcc_exact_match,131,0.611
+unsupported_hccs_added (count),43,49.0
