@@ -1,0 +1,73 @@
+priority,note_id,detail
+1 - critical value,16ee6752,"2026-04-27 eGFR 7.7 (kidney failure range, no ESRD on problem list)"
+1 - critical value,5896a60c,"2026-02-10 eGFR 5.1 (kidney failure range, no ESRD on problem list); 2026-04-14 eGFR 13 (kidney failure range, no ESRD on problem list); 2026-04-26 eGFR 1 (kidney failure range, no ESRD on problem list)"
+1 - critical value,6255e7bf,"2026-06-10 eGFR 5.2 (kidney failure range, no ESRD on problem list)"
+2 - review treatment,1f6f25f9,"HbA1c 4.3% on insulin or a sulfonylurea: hypoglycemia risk, provider query to review/de-escalate"
+2 - review treatment,28cd793c,"HbA1c 4.2% on insulin or a sulfonylurea: hypoglycemia risk, provider query to review/de-escalate"
+2 - unaddressed critical value,5896a60c,"Prior-year 2025-04-20 eGFR 13.5; 2025-07-28 eGFR 8.8; 2025-10-06 eGFR 11.5; 2025-11-02 eGFR 2.1; 2025-12-10 eGFR 9; no ESRD on the problem list: provider query, confirm follow-up"
+2 - unaddressed critical value,86811c2a,"Prior-year 2025-05-28 eGFR 9; 2025-06-17 eGFR 12.3; 2025-06-18 eGFR 7.8; no ESRD on the problem list: provider query, confirm follow-up"
+2 - unaddressed critical value,db61fd6a,"Prior-year 2025-08-11 eGFR 8.4; no ESRD on the problem list: provider query, confirm follow-up"
+2 - verify value,01e5d38a,eGFR changed by more than 50 within 30 days
+2 - verify value,080aba67,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,0add101b,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,16ee6752,eGFR changed by more than 50 within 30 days
+2 - verify value,171206d7,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,19bc1e33,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,1e2b00af,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,1e2b00af,eGFR changed by more than 50 within 30 days
+2 - verify value,1e9b5770,eGFR changed by more than 50 within 30 days
+2 - verify value,1f6f25f9,eGFR changed by more than 50 within 30 days
+2 - verify value,29aaebd7,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,3522d7af,eGFR above 150 mL/min/1.73m2
+2 - verify value,387cd148,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,3b024faa,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,3b024faa,eGFR changed by more than 50 within 30 days
+2 - verify value,4ac6f4c6,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,4ac6f4c6,eGFR changed by more than 50 within 30 days
+2 - verify value,4b6c7cf1,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,4ca1c599,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,5896a60c,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,5896a60c,Serum creatinine above 15 mg/dL without end-stage renal disease on the list
+2 - verify value,5896a60c,eGFR changed by more than 50 within 30 days
+2 - verify value,5add9b5b,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,5af6af55,eGFR changed by more than 50 within 30 days
+2 - verify value,5b10eace,eGFR changed by more than 50 within 30 days
+2 - verify value,5c031df0,eGFR above 150 mL/min/1.73m2
+2 - verify value,5c031df0,eGFR changed by more than 50 within 30 days
+2 - verify value,6255e7bf,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,6255e7bf,eGFR changed by more than 50 within 30 days
+2 - verify value,6a451cc1,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,6be0f069,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,7315e85d,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,7315e85d,eGFR changed by more than 50 within 30 days
+2 - verify value,74fe55d7,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,78898d50,eGFR above 150 mL/min/1.73m2
+2 - verify value,78898d50,eGFR changed by more than 50 within 30 days
+2 - verify value,7d86ddb0,eGFR above 150 mL/min/1.73m2
+2 - verify value,7d86ddb0,eGFR changed by more than 50 within 30 days
+2 - verify value,82d28f35,eGFR changed by more than 50 within 30 days
+2 - verify value,86811c2a,eGFR above 150 mL/min/1.73m2
+2 - verify value,891ee81d,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,8f2ed74f,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,93d15c2c,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,95e2fe89,eGFR changed by more than 50 within 30 days
+2 - verify value,96a26784,eGFR changed by more than 50 within 30 days
+2 - verify value,9826f5a1,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,9826f5a1,eGFR changed by more than 50 within 30 days
+2 - verify value,98d4b67a,eGFR above 150 mL/min/1.73m2
+2 - verify value,9f04ed9c,eGFR changed by more than 50 within 30 days
+2 - verify value,ada0585c,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,adb5e8dd,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,b5510a0d,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,c09baa5d,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,c2d778f0,eGFR changed by more than 50 within 30 days
+2 - verify value,c4ffdaeb,eGFR changed by more than 50 within 30 days
+2 - verify value,cb1b0022,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,d11dc16d,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,db61fd6a,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,ddbe5e09,eGFR above 150 mL/min/1.73m2
+2 - verify value,ef148ea5,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,f135d8ad,eGFR above 150 mL/min/1.73m2
+2 - verify value,f135d8ad,eGFR changed by more than 50 within 30 days
+2 - verify value,f514e33c,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)
+2 - verify value,ff0ae9c2,HbA1c below 4.0% in diabetes or above 20%: verify value; GSD gap stays open until verified. Provider query: if CKD/anemia is present HbA1c may be unreliable; consider fructosamine or CGM (GMI)

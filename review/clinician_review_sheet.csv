@@ -1,0 +1,21 @@
+case,note_id,topic,reviewer_verdict,error_type,"reviewer_comment (translated, condensed)"
+1,0a7c1259,Heart failure code (HCC 226),Rule right,Hallucinated diagnosis,Ischemic heart disease is not heart failure; HF needs a documented diagnosis supported by echo or BNP.
+2,171206d7,Heart failure code (HCC 226),Rule right,Hallucinated diagnosis,"No echo or BNP. HF would need symptoms and signs (dyspnea, orthopnea, PND, bilateral edema, JVD, crackles, S3, weight gain) or imaging (chest X-ray congestion, cardiomegaly, effusion); with such findings, query the provider. With CKD + HTN + documented HF the code is I13.0."
+3,29aaebd7,CKD HCC (stage 1–2 documented),Rule right,Unsupported coding,Only CKD stage 1–2 is on the problem list; the model's own rationale says stage 2 is supported yet it assigned HCC 329.
+4,5af6af55,CKD HCC (stage 1–2 documented),Rule right,Unsupported coding,Ischemic heart disease again coded as heart failure (I13.0). With eGFR 40 the stage should be confirmed (3b) before coding.
+5,6255e7bf,ESRD code from one eGFR,Rule right,Unsupported coding,"eGFR fell from 74 to 5: the critical alert is right, but coding ESRD from it is wrong; heart failure again inferred from ischemic heart disease."
+6,19bc1e33,CKD stage evidence,Rule right,Missed code/query,eGFR 21.9 with stage 3 documented: stage 4 is possible; query the provider to confirm the stage.
+7,16ee6752,Uncoded CKD suspected,Both wrong,Rule gap,Diabetes is valid (metformin). eGFR swings during cisplatin suggest acute kidney injury rather than CKD; chronicity must be confirmed. Several values < 30.
+8,6a451cc1,Uncoded CKD suspected,Rule right,Missed code/query,"Proteinuria, creatinine and eGFR all fit stage 3; with no matching diagnosis, send the provider a query."
+9,01e5d38a,Retinopathy code,Rule right,Hallucinated diagnosis,Eye exam shows no retinopathy; E11.319 is not supported.
+10,0add101b,Retinopathy finding,Rule right,Unsupported coding,"Retinopathy needs an eye exam; with diabetes and no exam, remind the provider about the annual diabetic eye exam."
+11,01d30c3c,Z79.82 aspirin,Model right,Pending check,Reviewer read aspirin therapy as present; the chart's medication list shows no aspirin (to recheck).
+12,1e2b00af,CBP gap,Rule right,Rule gap (ESRD exclusion),Systolic 144 is above target; the gap stays open. (HEDIS excludes ESRD/transplant patients like this one from CBP.)
+13,28f3241e,CBP gap,Rule right,Missed code/query,Diastolic 105 is above target; the gap stays open (needs < 90).
+14,0e63b9de,GSD gap,Model right,Denominator,Diabetes is documented; HbA1c control and the eye exam remain open gaps (reviewer applies payer programs without the 75-year age limit).
+15,269d2ca0,GSD gap,Model right,Denominator,"If diabetes is not active or only 'history of', no HbA1c is needed."
+16,15464bf1,KED gap,Rule right,Denominator,Diabetes documented; KED closes because both eGFR and UACR were done.
+17,5aa66cf2,HCC 37 support (MEAT),Rule right,Other,"HbA1c, UACR and eye exam are all due for this patient."
+18,28cd793c,Data-quality flag,Model right,Rule gap,HbA1c is low on two diabetes medications: one should be stopped or reduced (hypoglycemia risk).
+19,080aba67,Diabetes diagnosis,Rule right,Denominator,"Low HbA1c likely reflects insulin treatment; kidney findings (proteinuria, eGFR, creatinine) fit CKD stage 2–3a."
+20,86811c2a,Critical value alert,Model right,Rule gap,A fall in eGFR from 150 to 7 should raise a critical-value alert even outside the period.
