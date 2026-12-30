@@ -9,7 +9,7 @@ case,note_id,topic,reviewer_verdict,error_type,"reviewer_comment (translated, co
 8,6a451cc1,Uncoded CKD suspected,Rule right,Missed code/query,"Proteinuria, creatinine and eGFR all fit stage 3; with no matching diagnosis, send the provider a query."
 9,01e5d38a,Retinopathy code,Rule right,Hallucinated diagnosis,Eye exam shows no retinopathy; E11.319 is not supported.
 10,0add101b,Retinopathy finding,Rule right,Unsupported coding,"Retinopathy needs an eye exam; with diabetes and no exam, remind the provider about the annual diabetic eye exam."
-11,01d30c3c,Z79.82 aspirin,Model right,Pending check,Reviewer read aspirin therapy as present; the chart's medication list shows no aspirin (to recheck).
+11,01d30c3c,Z79.82 aspirin,Rule right,Hallucinated medication,"No aspirin on the medication list. The model's rationale stated 'aspirin therapy' as if it were in the chart; on first read the reviewer accepted it, then confirmed against the source."
 12,1e2b00af,CBP gap,Rule right,Rule gap (ESRD exclusion),Systolic 144 is above target; the gap stays open. (HEDIS excludes ESRD/transplant patients like this one from CBP.)
 13,28f3241e,CBP gap,Rule right,Missed code/query,Diastolic 105 is above target; the gap stays open (needs < 90).
 14,0e63b9de,GSD gap,Model right,Denominator,Diabetes is documented; HbA1c control and the eye exam remain open gaps (reviewer applies payer programs without the 75-year age limit).
