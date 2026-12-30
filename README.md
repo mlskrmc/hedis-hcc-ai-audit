@@ -63,6 +63,13 @@ Error types: hallucinated diagnosis or medication 4, unsupported coding (upcodin
 - **Overtreatment:** HbA1c < 5.4% on insulin or a sulfonylurea now raises a hypoglycemia-risk query.
 - **Unaddressed prior-year critical value:** an eGFR < 15 last year with ESRD still undocumented now raises a follow-up query.
 
+## Related work
+
+- **Soroush et al., "Large Language Models Are Poor Medical Coders," *NEJM AI* 2024** ([doi:10.1056/AIdbp2300040](https://doi.org/10.1056/AIdbp2300040)). GPT-4, GPT-3.5, Gemini Pro and Llama 2 all stayed below 50% accuracy at reproducing medical codes; GPT-4's exact-match rate for ICD-10-CM was 33.9%. This project's 37% full-code-set agreement is in the same range.
+- **Simmons et al., "Extracting ICD Codes from Clinical Documentation Using Large Language Models," *Applied Clinical Informatics* 2025;16(2):337–344** ([doi:10.1055/a-2491-3872](https://doi.org/10.1055/a-2491-3872)). On inpatient notes, the models extracted significantly more unique ICD-10-CM codes than a human coder, the same over-coding pattern seen here.
+
+What this project adds: HEDIS care gaps, HCC risk-adjustment support and patient-safety alerts evaluated together on outpatient-style charts; a reference built from a nurse auditor's rules, with the clinician review also correcting those rules; payment-relevant scoring (unsupported HCCs after the CMS-HCC V28 hierarchy); and a measured effect of clinician-written guardrails (−38% unsupported HCCs, not zero).
+
 ## From audit to tool
 
 The rules from this review run in a small web tool that audits a pasted chart summary and checks each AI-suggested code against them (same output as `src/build_dataset.py` on all 131 charts). The intended workflow: **AI-assisted auditing, not autonomous clinical auditing.**
