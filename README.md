@@ -52,11 +52,11 @@ I reviewed 20 disagreements chart by chart (`review/clinician_review_sheet.csv`)
 
 | Verdict | Cases |
 |---|---|
-| Rule right, model wrong | 14 |
-| Model right | 5 |
+| Rule right, model wrong | 15 |
+| Model right | 4 |
 | Both wrong | 1 |
 
-Error types: unsupported coding (upcoding) 4, wrong measure denominator 4, hallucinated diagnosis 3, missed code or query 3, gaps in the rules 4 (one case is pending a recheck). Four cases exposed gaps in my own rules, which I fixed before the v2 run:
+Error types: hallucinated diagnosis or medication 4, unsupported coding (upcoding) 4, wrong measure denominator 4, missed code or query 3, gaps in the rules 4. One lesson: the model wrote an invented medication ("aspirin therapy") into its own rationale, and the rationale was convincing enough that I first accepted it. Check the source chart, not the model's explanation. Four cases exposed gaps in my own rules, which I fixed before the v2 run:
 
 - **CBP excludes ESRD and kidney transplant** (HEDIS exclusion that the first rules lacked).
 - **Possible acute kidney injury:** a patient on cisplatin with eGFR swinging from 106 to 7.7 was flagged as suspected CKD; with a nephrotoxic drug and a ≥ 30% fall within 30 days, the rule now asks the provider to confirm chronicity instead.
