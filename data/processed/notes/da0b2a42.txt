@@ -1,0 +1,49 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: da0b2a42   Age: 66   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Chronic sinusitis (disorder) (onset 1978-07-03)
+  - Body mass index 40+ - severely obese (finding) (onset 1982-03-04)
+  - Body mass index 30+ - obesity (finding) (onset 1988-03-10)
+  - Diabetes mellitus type 2 (disorder) (onset 2002-01-10)
+  - Hypertriglyceridemia (disorder) (onset 2003-01-16)
+  - Metabolic syndrome X (disorder) (onset 2003-01-16)
+  - Hyperglycemia (disorder) (onset 2003-01-16)
+  - Anemia (disorder) (onset 2003-01-16)
+  - Neuropathy due to type 2 diabetes mellitus (disorder) (onset 2004-01-22)
+  - Ischemic heart disease (disorder) (onset 2010-02-25)
+  - Acute ST segment elevation myocardial infarction (disorder) (onset 2015-07-10)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-05-29  wellness: General examination of patient (procedure)
+  - 2026-08-24  ambulatory: Ophthalmic examination and evaluation (procedure)
+
+Results in review period:
+  - 2026-05-29  Blood pressure: 116/70 mmHg
+  - 2026-05-29  HbA1c: 8.1%
+  - 2026-05-29  eGFR: 113.9 mL/min/1.73m2
+  - 2026-05-29  Serum creatinine: 1.4 mg/dL
+  - 2026-05-29  Urine albumin/creatinine ratio: 13.2 mg/g (A1)
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-08-29  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+  - 2026-08-24  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+
+Most recent results before review period:
+  - 2025-05-23  HbA1c: 8.7%
+  - 2025-05-23  eGFR: 129.7 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - aspirin 81 MG Oral Tablet
+  - atorvastatin 40 MG Oral Tablet
+  - carvedilol 25 MG Oral Tablet
+  - diphenhydrAMINE Hydrochloride 25 MG Oral Tablet
+  - hydrochlorothiazide 25 MG / losartan potassium 100 MG Oral Tablet
+  - prasugrel 10 MG Oral Tablet
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-08-24)

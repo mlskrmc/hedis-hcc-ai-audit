@@ -1,0 +1,82 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 891ee81d   Age: 67   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Adolescent idiopathic scoliosis (disorder) (onset 1970-07-12)
+  - Chronic pain (finding) (onset 2014-02-03)
+  - Chronic low back pain (finding) (onset 2014-02-03)
+  - Fibromyalgia (disorder) (onset 2014-02-03)
+  - Prediabetes (finding) (onset 2016-09-10)
+  - Anemia (disorder) (onset 2018-09-22)
+  - Acute ST segment elevation myocardial infarction (disorder) (onset 2018-11-19)
+  - Diabetes mellitus type 2 (disorder) (onset 2019-09-28)
+  - Neuropathy due to type 2 diabetes mellitus (disorder) (onset 2020-10-03)
+  - Hypertriglyceridemia (disorder) (onset 2020-10-03)
+  - Metabolic syndrome X (disorder) (onset 2020-10-03)
+  - Ischemic heart disease (disorder) (onset 2022-10-15)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 2024-10-26)
+  - Chronic kidney disease stage 1 (disorder) (onset 2024-10-26)
+
+Visits in review period: 5 (outpatient 2, urgentcare 1, ambulatory 1, wellness 1)
+  - 2026-05-09  outpatient: Encounter for check up (procedure)
+  - 2026-06-27  outpatient: Encounter for check up (procedure)
+  - 2026-07-04  urgentcare: Urgent care clinic (environment)
+  - 2026-08-13  ambulatory: Ophthalmic examination and evaluation (procedure)
+  - 2026-11-07  wellness: General examination of patient (procedure)
+
+Results in review period:
+  - 2026-05-09  Blood pressure: 137/84 mmHg
+  - 2026-06-27  Blood pressure: 133/83 mmHg
+  - 2026-11-07  Blood pressure: 132/92 mmHg
+  - 2026-05-09  HbA1c: 3.9%
+  - 2026-06-27  HbA1c: 3.9%
+  - 2026-07-04  HbA1c: 3.9%
+  - 2026-11-07  HbA1c: 3.9%
+  - 2026-05-09  eGFR: 117.1 mL/min/1.73m2
+  - 2026-05-09  eGFR: 83.5 mL/min/1.73m2
+  - 2026-06-27  eGFR: 95.3 mL/min/1.73m2
+  - 2026-06-27  eGFR: 82 mL/min/1.73m2
+  - 2026-07-04  eGFR: 96.4 mL/min/1.73m2
+  - 2026-11-07  eGFR: 90.5 mL/min/1.73m2
+  - 2026-11-07  eGFR: 74.4 mL/min/1.73m2
+  - 2026-05-09  Serum creatinine: 1.6 mg/dL
+  - 2026-05-09  Serum creatinine: 1.1 mg/dL
+  - 2026-06-27  Serum creatinine: 1.6 mg/dL
+  - 2026-06-27  Serum creatinine: 1.1 mg/dL
+  - 2026-07-04  Serum creatinine: 1.5 mg/dL
+  - 2026-11-07  Serum creatinine: 1.5 mg/dL
+  - 2026-11-07  Serum creatinine: 1.2 mg/dL
+  - 2026-05-09  Urine albumin/creatinine ratio: 10.1 mg/g (A1)
+  - 2026-06-27  Urine albumin/creatinine ratio: 12.8 mg/g (A1)
+  - 2026-11-07  Urine albumin/creatinine ratio: 10 mg/g (A1)
+  - 2026-05-09  Urine protein (dipstick): +
+  - 2026-06-27  Urine protein (dipstick): +
+  - 2026-07-04  Urine protein (dipstick): +
+  - 2026-11-07  Urine protein (dipstick): +
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-09-17  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+  - 2026-08-13  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+
+Most recent results before review period:
+  - 2025-11-01  HbA1c: 3.9%
+  - 2025-11-01  eGFR: 87.8 mL/min/1.73m2
+
+Medications active during review period:
+  - 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - 24 HR metoprolol succinate 200 MG Extended Release Oral Tablet
+  - 72 HR Fentanyl 0.025 MG/HR Transdermal System
+  - Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  - Clopidogrel 75 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - aspirin 81 MG Oral Tablet
+  - atorvastatin 40 MG Oral Tablet
+  - ferrous sulfate 325 MG Oral Tablet
+  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]
+  - lisinopril 10 MG Oral Tablet
+  - prasugrel 10 MG Oral Tablet
+  - tramadol hydrochloride 50 MG Oral Tablet
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-08-13)

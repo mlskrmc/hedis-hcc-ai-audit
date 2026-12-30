@@ -1,0 +1,40 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: d5169621   Age: 73   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Prediabetes (finding) (onset 1987-10-21)
+  - Anemia (disorder) (onset 1990-10-24)
+  - Essential hypertension (disorder) (onset 1990-10-24)
+  - Body mass index 30+ - obesity (finding) (onset 1996-11-27)
+  - Polyp of colon (disorder) (onset 2008-07-29)
+  - Recurrent rectal polyp (disorder) (onset 2009-12-08)
+  - Metabolic syndrome X (disorder) (onset 2010-02-10)
+  - Ischemic heart disease (disorder) (onset 2018-03-28)
+  - Viral sinusitis (disorder) (onset 2026-09-23)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-05-13  wellness: General examination of patient (procedure)
+  - 2026-09-23  ambulatory: Encounter for symptom (procedure)
+
+Results in review period:
+  - 2026-05-13  Blood pressure: 108/84 mmHg
+  - 2026-05-13  HbA1c: 5.9%
+  - 2026-05-13  eGFR: 92.8 mL/min/1.73m2
+  - 2026-05-13  Serum creatinine: 1 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-05-07  HbA1c: 6.3%
+  - 2025-05-07  eGFR: 108.1 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - ferrous sulfate 325 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet

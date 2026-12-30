@@ -1,0 +1,51 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: da8b6460   Age: 77   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 1971-03-15)
+  - Anemia (disorder) (onset 1986-03-31)
+  - Diabetes mellitus type 2 (disorder) (onset 1986-03-31)
+  - Metabolic syndrome X (disorder) (onset 1986-03-31)
+  - Hypertriglyceridemia (disorder) (onset 1989-01-16)
+  - Nonproliferative diabetic retinopathy due to type II diabetes mellitus (onset 2003-12-02)
+  - Ischemic heart disease (disorder) (onset 2005-02-14)
+  - Acute ST segment elevation myocardial infarction (disorder) (onset 2012-09-06)
+  - Chronic neck pain (finding) (onset 2014-02-05)
+  - Chronic pain (finding) (onset 2014-02-05)
+  - Neuropathy due to type 2 diabetes mellitus (disorder) (onset 2014-04-07)
+  - Hyperlipidemia (disorder) (onset 2019-05-06)
+
+Visits in review period: 3 (ambulatory 2, wellness 1)
+  - 2026-02-18  ambulatory: Ophthalmic examination and evaluation (procedure)
+  - 2026-06-15  wellness: General examination of patient (procedure)
+  - 2026-06-16  ambulatory: Follow-up encounter (procedure)
+
+Results in review period:
+  - 2026-06-15  Blood pressure: 111/64 mmHg
+  - 2026-06-15  HbA1c: 6.9%
+  - 2026-06-15  eGFR: 123.2 mL/min/1.73m2
+  - 2026-06-16  eGFR: 77.5 mL/min/1.73m2
+  - 2026-06-15  Serum creatinine: 0.8 mg/dL
+  - 2026-06-16  Serum creatinine: 3.2 mg/dL
+  - 2026-06-15  Urine albumin/creatinine ratio: 11.7 mg/g (A1)
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-04-24  Right eye: Moderate non-proliferative retinopathy; Left eye: Moderate non-proliferative retinopathy
+  - 2026-02-18  Right eye: Moderate non-proliferative retinopathy; Left eye: Moderate non-proliferative retinopathy
+
+Most recent results before review period:
+  - 2025-06-09  HbA1c: 6.9%
+  - 2025-06-16  eGFR: 89.8 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Alteplase 100 MG Injection
+  - Clopidogrel 75 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 10 MG Oral Tablet
+  - Simvastatin 20 MG Oral Tablet
+  - atenolol 25 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet
+  - pravastatin sodium 80 MG Oral Tablet
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-02-18)

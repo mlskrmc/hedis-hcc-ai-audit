@@ -1,0 +1,31 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: f5a22ab9   Age: 66   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 1982-12-27)
+  - Osteoarthritis of knee (disorder) (onset 2012-01-20)
+  - Essential hypertension (disorder) (onset 2017-12-04)
+  - Ischemic heart disease (disorder) (onset 2020-12-21)
+
+Visits in review period: 1 (wellness 1)
+  - 2026-01-19  wellness: General examination of patient (procedure)
+
+Results in review period:
+  - 2026-01-19  Blood pressure: 116/92 mmHg
+  - 2026-01-19  eGFR: 73.2 mL/min/1.73m2
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-01-13  eGFR: 149.4 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Naproxen sodium 220 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet

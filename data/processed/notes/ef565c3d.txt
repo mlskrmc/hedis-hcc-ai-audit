@@ -1,0 +1,57 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: ef565c3d   Age: 81   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 1979-05-19)
+  - Prediabetes (finding) (onset 1991-03-23)
+  - Anemia (disorder) (onset 1991-03-23)
+  - Osteoarthritis of knee (disorder) (onset 1992-12-20)
+  - Essential hypertension (disorder) (onset 1995-03-04)
+  - Metabolic syndrome X (disorder) (onset 1995-03-04)
+  - Hyperlipidemia (disorder) (onset 2006-05-06)
+  - Ischemic heart disease (disorder) (onset 2008-05-17)
+  - Acute non-ST segment elevation myocardial infarction (disorder) (onset 2018-08-07)
+  - Alzheimer's disease (disorder) (onset 2026-07-04)
+  - Acute viral pharyngitis (disorder) (onset 2026-07-25)
+
+Visits in review period: 7 (ambulatory 4, urgentcare 1, outpatient 1, wellness 1)
+  - 2026-07-18  ambulatory: Encounter for check up (procedure)
+  - 2026-07-25  ambulatory: Encounter for symptom (procedure)
+  - 2026-08-29  wellness: General examination of patient (procedure)
+  - 2026-09-05  ambulatory: Follow-up encounter (procedure)
+  - 2026-09-12  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-07-04  Blood pressure: 101/55 mmHg
+  - 2026-08-29  Blood pressure: 113/64 mmHg
+  - 2026-07-04  HbA1c: 6%
+  - 2026-07-11  HbA1c: 5.8%
+  - 2026-08-29  HbA1c: 6%
+  - 2026-07-04  eGFR: 103.6 mL/min/1.73m2
+  - 2026-08-29  eGFR: 86.7 mL/min/1.73m2
+  - 2026-09-05  eGFR: 73.8 mL/min/1.73m2
+  - 2026-07-04  Serum creatinine: 0.8 mg/dL
+  - 2026-08-29  Serum creatinine: 0.9 mg/dL
+  - 2026-09-05  Serum creatinine: 2.8 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-08-23  HbA1c: 5.8%
+  - 2025-08-24  eGFR: 75.9 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Galantamine 4 MG Oral Tablet
+  - Naproxen sodium 220 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 10 MG Oral Tablet
+  - Simvastatin 20 MG Oral Tablet
+  - aspirin 81 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet
+  - lisinopril 20 MG Oral Tablet
+  - metoprolol tartrate 50 MG Oral Tablet
+  - sodium fluoride 0.0272 MG/MG Oral Gel (stopped 2026-09-12)

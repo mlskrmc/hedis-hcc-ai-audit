@@ -1,0 +1,34 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 8f0d65a6   Age: 69   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Recurrent urinary tract infection (disorder) (onset 1980-09-05)
+  - Prediabetes (finding) (onset 1985-08-24)
+  - Anemia (disorder) (onset 1985-08-24)
+  - Essential hypertension (disorder) (onset 1991-08-31)
+  - Sleep disorder (disorder) (onset 1994-06-06)
+  - Sleep apnea (disorder) (onset 1994-06-25)
+  - Body mass index 30+ - obesity (finding) (onset 1997-10-04)
+  - Chronic sinusitis (disorder) (onset 2014-03-02)
+  - Metabolic syndrome X (disorder) (onset 2018-01-27)
+
+Visits in review period: 1 (wellness 1)
+  - 2026-03-14  wellness: General examination of patient (procedure)
+
+Results in review period:
+  - 2026-03-14  Blood pressure: 124/82 mmHg
+  - 2026-03-14  HbA1c: 6.2%
+  - 2026-03-14  eGFR: 85.4 mL/min/1.73m2
+  - 2026-03-14  Serum creatinine: 0.8 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-03-08  HbA1c: 6.2%
+  - 2025-03-08  eGFR: 116.8 mL/min/1.73m2
+
+Medications active during review period:
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet

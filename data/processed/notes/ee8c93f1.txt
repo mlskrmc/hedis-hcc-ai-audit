@@ -1,0 +1,29 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: ee8c93f1   Age: 73   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 1995-06-07)
+  - Osteoarthritis of hip (disorder) (onset 2000-01-03)
+  - Chronic sinusitis (disorder) (onset 2001-10-29)
+  - Essential hypertension (disorder) (onset 2006-06-14)
+  - Gingival disease (disorder) (onset 2026-10-21)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-10-07  wellness: General examination of patient (procedure)
+  - 2026-10-21  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-10-07  Blood pressure: 108/66 mmHg
+  - 2026-10-07  eGFR: 71.1 mL/min/1.73m2
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-10-01  eGFR: 129.3 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Naproxen sodium 220 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet

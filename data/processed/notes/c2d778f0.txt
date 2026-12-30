@@ -1,0 +1,45 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: c2d778f0   Age: 74   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 1986-11-27)
+  - Hyperlipidemia (disorder) (onset 2012-11-08)
+  - Essential hypertension (disorder) (onset 2015-11-26)
+  - Ischemic heart disease (disorder) (onset 2023-09-28)
+  - Sinusitis (disorder) (onset 2025-10-28)
+  - Chronic sinusitis (disorder) (onset 2026-01-26)
+  - Gingivitis (disorder) (onset 2026-02-05)
+
+Visits in review period: 11 (ambulatory 6, outpatient 4, wellness 1)
+  - 2026-02-26  ambulatory: Encounter for symptom (procedure)
+  - 2026-05-21  ambulatory: Encounter for symptom (procedure)
+  - 2026-05-28  outpatient: Encounter for check up (procedure)
+  - 2026-06-04  outpatient: Encounter for check up (procedure)
+  - 2026-06-11  ambulatory: Encounter for symptom (procedure)
+
+Results in review period:
+  - 2026-01-22  Blood pressure: 132/83 mmHg
+  - 2026-02-05  Blood pressure: 134/90 mmHg
+  - 2026-05-28  Blood pressure: 130/92 mmHg
+  - 2026-01-22  eGFR: 147.5 mL/min/1.73m2
+  - 2026-01-23  eGFR: 71.1 mL/min/1.73m2
+  - 2026-02-05  eGFR: 142.4 mL/min/1.73m2
+  - 2026-05-28  eGFR: 127.7 mL/min/1.73m2
+  - 2026-01-23  Serum creatinine: 2.5 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-01-23  eGFR: 87.1 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Alteplase 100 MG Injection
+  - Clopidogrel 75 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 10 MG Oral Tablet
+  - Simvastatin 20 MG Oral Tablet
+  - sodium fluoride 0.0272 MG/MG Oral Gel (stopped 2026-02-19)

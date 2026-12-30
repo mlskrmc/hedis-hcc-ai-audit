@@ -1,0 +1,41 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 98a99ce9   Age: 66   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Prediabetes (finding) (onset 1998-01-17)
+  - Anemia (disorder) (onset 1998-01-17)
+  - Body mass index 30+ - obesity (finding) (onset 1998-01-17)
+  - Chronic pain (finding) (onset 2014-02-03)
+  - Chronic low back pain (finding) (onset 2014-02-03)
+  - Chronic neck pain (finding) (onset 2014-02-03)
+  - Metabolic syndrome X (disorder) (onset 2018-12-15)
+  - Essential hypertension (disorder) (onset 2018-12-15)
+  - Ischemic heart disease (disorder) (onset 2020-12-26)
+  - Polyp of colon (disorder) (onset 2025-11-05)
+  - Streptococcal sore throat (disorder) (onset 2026-09-26)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-01-24  wellness: General examination of patient (procedure)
+  - 2026-09-26  ambulatory: Encounter for symptom (procedure)
+
+Results in review period:
+  - 2026-01-24  Blood pressure: 113/67 mmHg
+  - 2026-01-24  HbA1c: 6.4%
+  - 2026-01-24  eGFR: 143.7 mL/min/1.73m2
+  - 2026-01-24  Serum creatinine: 0.6 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-01-18  HbA1c: 6%
+  - 2025-01-18  eGFR: 157.6 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Penicillin V Potassium 500 MG Oral Tablet (stopped 2026-10-04)
+  - Simvastatin 20 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet

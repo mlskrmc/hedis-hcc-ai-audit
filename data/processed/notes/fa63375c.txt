@@ -1,0 +1,49 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: fa63375c   Age: 80   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Anemia (disorder) (onset 1980-07-25)
+  - Prediabetes (finding) (onset 1980-07-25)
+  - Diabetes mellitus type 2 (disorder) (onset 2001-06-08)
+  - Metabolic syndrome X (disorder) (onset 2002-06-14)
+  - Hypertriglyceridemia (disorder) (onset 2002-06-14)
+  - Neuropathy due to type 2 diabetes mellitus (disorder) (onset 2003-06-20)
+  - Osteoarthritis of knee (disorder) (onset 2007-01-20)
+  - Acute ST segment elevation myocardial infarction (disorder) (onset 2009-11-05)
+  - Hyperlipidemia (disorder) (onset 2017-09-08)
+  - Ischemic heart disease (disorder) (onset 2018-09-14)
+  - Idiopathic atrophic hypothyroidism (disorder) (onset 2019-08-25)
+  - Gingival disease (disorder) (onset 2026-11-13)
+
+Visits in review period: 4 (ambulatory 3, wellness 1)
+  - 2026-08-17  ambulatory: Ophthalmic examination and evaluation (procedure)
+  - 2026-10-30  wellness: General examination of patient (procedure)
+  - 2026-10-31  ambulatory: Follow-up encounter (procedure)
+  - 2026-11-13  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-10-30  Blood pressure: 144/83 mmHg
+  - 2026-10-30  HbA1c: 6.9%
+  - 2026-10-30  eGFR: 82.1 mL/min/1.73m2
+  - 2026-10-31  eGFR: 89.2 mL/min/1.73m2
+  - 2026-10-30  Serum creatinine: 0.6 mg/dL
+  - 2026-10-31  Serum creatinine: 3.2 mg/dL
+  - 2026-10-30  Urine albumin/creatinine ratio: 9.6 mg/g (A1)
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-09-21  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+  - 2026-08-17  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+
+Most recent results before review period:
+  - 2025-10-24  HbA1c: 6.9%
+  - 2025-10-31  eGFR: 88.6 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Levothyroxine Sodium 0.075 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 10 MG Oral Tablet
+  - Simvastatin 20 MG Oral Tablet
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-08-17)

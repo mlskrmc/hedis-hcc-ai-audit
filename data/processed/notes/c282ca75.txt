@@ -1,0 +1,34 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: c282ca75   Age: 72   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Osteoarthritis of knee (disorder) (onset 1989-10-24)
+  - Chronic pain (finding) (onset 2005-01-13)
+  - Essential hypertension (disorder) (onset 2012-04-10)
+  - Dependent drug abuse (disorder) (onset 2020-01-28)
+  - Ischemic heart disease (disorder) (onset 2020-05-26)
+
+Visits in review period: 4 (ambulatory 3, wellness 1)
+  - 2026-01-02  ambulatory: Encounter for problem (procedure)
+  - 2026-02-01  ambulatory: Encounter for problem (procedure)
+  - 2026-03-03  ambulatory: Encounter for problem (procedure)
+  - 2026-06-30  wellness: General examination of patient (procedure)
+
+Results in review period:
+  - 2026-06-30  Blood pressure: 113/85 mmHg
+  - 2026-06-30  eGFR: 125.5 mL/min/1.73m2
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-11-11  eGFR: 139.1 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Naproxen sodium 220 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet

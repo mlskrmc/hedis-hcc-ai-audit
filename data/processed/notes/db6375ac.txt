@@ -1,0 +1,63 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: db6375ac   Age: 59   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Alcoholism (disorder) (onset 1995-08-06)
+  - Body mass index 30+ - obesity (finding) (onset 1998-08-09)
+  - Essential hypertension (disorder) (onset 2015-06-21)
+  - Chronic kidney disease stage 1 (disorder) (onset 2018-07-08)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 2018-07-08)
+  - Ischemic heart disease (disorder) (onset 2018-07-08)
+  - Microalbuminuria due to type 2 diabetes mellitus (disorder) (onset 2020-07-19)
+  - Chronic kidney disease stage 2 (disorder) (onset 2020-07-19)
+  - Proteinuria due to type 2 diabetes mellitus (disorder) (onset 2021-07-25)
+  - Chronic kidney disease stage 3 (disorder) (onset 2021-07-25)
+  - Acute viral pharyngitis (disorder) (onset 2026-10-29)
+
+Visits in review period: 8 (ambulatory 3, outpatient 2, urgentcare 2, wellness 1)
+  - 2026-08-23  wellness: General examination of patient (procedure)
+  - 2026-09-06  ambulatory: Encounter for check up (procedure)
+  - 2026-10-29  ambulatory: Encounter for symptom (procedure)
+  - 2026-11-08  urgentcare: Urgent care clinic (environment)
+  - 2026-11-15  urgentcare: Urgent care clinic (environment)
+
+Results in review period:
+  - 2026-02-08  Blood pressure: 118/88 mmHg
+  - 2026-05-03  Blood pressure: 111/93 mmHg
+  - 2026-08-23  Blood pressure: 116/91 mmHg
+  - 2026-11-08  Blood pressure: 121/94 mmHg
+  - 2026-02-08  eGFR: 34 mL/min/1.73m2
+  - 2026-02-08  eGFR: 26 mL/min/1.73m2
+  - 2026-05-03  eGFR: 39.2 mL/min/1.73m2
+  - 2026-05-03  eGFR: 17.4 mL/min/1.73m2
+  - 2026-08-23  eGFR: 56.5 mL/min/1.73m2
+  - 2026-08-23  eGFR: 26.7 mL/min/1.73m2
+  - 2026-11-08  eGFR: 51.7 mL/min/1.73m2
+  - 2026-11-08  eGFR: 19.4 mL/min/1.73m2
+  - 2026-11-15  eGFR: 56.6 mL/min/1.73m2
+  - 2026-02-08  Serum creatinine: 1.9 mg/dL
+  - 2026-05-03  Serum creatinine: 1.9 mg/dL
+  - 2026-08-23  Serum creatinine: 1.9 mg/dL
+  - 2026-11-08  Serum creatinine: 2 mg/dL
+  - 2026-11-15  Serum creatinine: 2 mg/dL
+  - 2026-02-08  Urine protein (dipstick): ++
+  - 2026-05-03  Urine protein (dipstick): ++
+  - 2026-08-23  Urine protein (dipstick): ++
+  - 2026-11-08  Urine protein (dipstick): ++
+  - 2026-11-15  Urine protein (dipstick): ++
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-12-07  eGFR: 46.3 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Sertraline 100 MG Oral Tablet
+  - Simvastatin 20 MG Oral Tablet
+  - sodium fluoride 0.0272 MG/MG Oral Gel (stopped 2026-09-06)

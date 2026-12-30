@@ -1,0 +1,45 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: e9d5409b   Age: 77   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Prediabetes (finding) (onset 1977-07-06)
+  - Body mass index 30+ - obesity (finding) (onset 1989-05-03)
+  - Diabetes mellitus type 2 (disorder) (onset 2015-07-29)
+  - Metabolic syndrome X (disorder) (onset 2016-08-03)
+  - Essential hypertension (disorder) (onset 2016-08-03)
+  - Hypertriglyceridemia (disorder) (onset 2016-08-03)
+  - Nonproliferative diabetic retinopathy due to type II diabetes mellitus (onset 2017-06-09)
+  - Ischemic heart disease (disorder) (onset 2018-08-15)
+  - Polyp of colon (disorder) (onset 2025-09-14)
+
+Visits in review period: 3 (ambulatory 2, wellness 1)
+  - 2026-09-30  wellness: General examination of patient (procedure)
+  - 2026-11-12  ambulatory: Encounter for check up (procedure)
+  - 2026-11-19  ambulatory: Ophthalmic examination and evaluation (procedure)
+
+Results in review period:
+  - 2026-09-30  Blood pressure: 80/52 mmHg
+  - 2026-09-30  HbA1c: 6.9%
+  - 2026-09-30  eGFR: 124.6 mL/min/1.73m2
+  - 2026-09-30  Serum creatinine: 0.6 mg/dL
+  - 2026-09-30  Urine albumin/creatinine ratio: 3.1 mg/g (A1)
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-01-28  Right eye: Mild non-proliferative retinopathy; Left eye: Mild non-proliferative retinopathy
+  - 2025-12-24  Right eye: Mild non-proliferative retinopathy; Left eye: Mild non-proliferative retinopathy
+  - 2026-11-19  Right eye: Mild non-proliferative retinopathy; Left eye: Mild non-proliferative retinopathy
+
+Most recent results before review period:
+  - 2025-09-24  HbA1c: 6.9%
+  - 2025-09-24  eGFR: 142.4 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-11-19)

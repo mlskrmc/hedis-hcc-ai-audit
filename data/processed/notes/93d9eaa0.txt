@@ -1,0 +1,35 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 93d9eaa0   Age: 67   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Prediabetes (finding) (onset 1978-08-09)
+  - Anemia (disorder) (onset 1978-08-09)
+  - Essential hypertension (disorder) (onset 1984-08-15)
+  - Body mass index 30+ - obesity (finding) (onset 1997-10-29)
+  - Metabolic syndrome X (disorder) (onset 2007-12-26)
+  - Idiopathic atrophic hypothyroidism (disorder) (onset 2023-11-23)
+  - Gingivitis (disorder) (onset 2026-04-08)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-04-08  wellness: General examination of patient (procedure)
+  - 2026-04-22  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-04-08  Blood pressure: 119/78 mmHg
+  - 2026-04-08  HbA1c: 6.3%
+  - 2026-04-08  eGFR: 124.7 mL/min/1.73m2
+  - 2026-04-08  Serum creatinine: 0.6 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-04-02  HbA1c: 6.4%
+  - 2025-04-02  eGFR: 57.1 mL/min/1.73m2
+
+Medications active during review period:
+  - Levothyroxine Sodium 0.075 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet
+  - sodium fluoride 0.0272 MG/MG Oral Gel (stopped 2026-04-22)

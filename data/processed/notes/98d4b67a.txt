@@ -1,0 +1,41 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 98d4b67a   Age: 55   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Osteoarthritis of hip (disorder) (onset 2011-01-05)
+  - Body mass index 30+ - obesity (finding) (onset 2011-04-26)
+  - Essential hypertension (disorder) (onset 2011-04-26)
+  - Chronic pain (finding) (onset 2014-02-06)
+  - Chronic low back pain (finding) (onset 2014-02-06)
+  - Viral sinusitis (disorder) (onset 2026-01-19)
+  - Ischemic heart disease (disorder) (onset 2026-07-21)
+  - Primary dental caries (disorder) (onset 2026-08-11)
+
+Visits in review period: 6 (ambulatory 5, wellness 1)
+  - 2026-07-21  wellness: General examination of patient (procedure)
+  - 2026-07-28  ambulatory: Encounter for problem (procedure)
+  - 2026-08-01  ambulatory: Encounter for problem (procedure)
+  - 2026-08-02  ambulatory: Encounter for problem (procedure)
+  - 2026-08-11  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-07-21  Blood pressure: 127/86 mmHg
+  - 2026-07-21  eGFR: 155.8 mL/min/1.73m2
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-07-15  eGFR: 91.7 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - 24 HR nicotine 0.292 MG/HR Transdermal System
+  - Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Naproxen sodium 220 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - sodium fluoride 0.0272 MG/MG Oral Gel (stopped 2026-08-12)

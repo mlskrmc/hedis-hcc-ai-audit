@@ -1,0 +1,44 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: ae0d880c   Age: 71   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Chronic sinusitis (disorder) (onset 1980-06-19)
+  - Body mass index 30+ - obesity (finding) (onset 1996-08-05)
+  - Essential hypertension (disorder) (onset 2004-12-27)
+  - Prediabetes (finding) (onset 2008-01-14)
+  - Metabolic syndrome X (disorder) (onset 2008-01-14)
+  - Anemia (disorder) (onset 2010-01-25)
+  - Loss of teeth (disorder) (onset 2013-03-04)
+  - Ischemic heart disease (disorder) (onset 2024-04-15)
+  - Fracture of bone (disorder) (onset 2026-08-08)
+  - Fracture of clavicle (disorder) (onset 2026-08-08)
+  - Viral sinusitis (disorder) (onset 2026-08-28)
+
+Visits in review period: 4 (ambulatory 2, wellness 1, emergency 1)
+  - 2026-04-27  wellness: General examination of patient (procedure)
+  - 2026-08-08  emergency: Emergency room admission (procedure)
+  - 2026-08-28  ambulatory: Encounter for symptom (procedure)
+  - 2026-10-28  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-04-27  Blood pressure: 121/92 mmHg
+  - 2026-04-27  HbA1c: 5.9%
+  - 2026-04-27  eGFR: 120 mL/min/1.73m2
+  - 2026-04-27  Serum creatinine: 0.6 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-04-21  HbA1c: 6%
+  - 2025-04-21  eGFR: 76.3 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Acetaminophen 325 MG / HYDROcodone Bitartrate 7.5 MG Oral Tablet
+  - Acetaminophen 325 MG Oral Tablet (stopped 2026-10-28)
+  - Clopidogrel 75 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet

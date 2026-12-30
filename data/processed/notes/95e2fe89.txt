@@ -1,0 +1,47 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 95e2fe89   Age: 70   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 1981-03-24)
+  - Chronic sinusitis (disorder) (onset 1990-12-29)
+  - Diabetes mellitus type 2 (disorder) (onset 2007-01-23)
+  - Metabolic syndrome X (disorder) (onset 2008-01-29)
+  - Hypertriglyceridemia (disorder) (onset 2008-01-29)
+  - Anemia (disorder) (onset 2009-02-03)
+  - Hyperlipidemia (disorder) (onset 2012-02-21)
+  - Essential hypertension (disorder) (onset 2015-03-10)
+  - Neuropathy due to type 2 diabetes mellitus (disorder) (onset 2025-05-06)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 2026-05-12)
+  - Chronic kidney disease stage 1 (disorder) (onset 2026-05-12)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-05-12  wellness: General examination of patient (procedure)
+  - 2026-05-19  ambulatory: Follow-up encounter (procedure)
+
+Results in review period:
+  - 2026-05-12  Blood pressure: 107/70 mmHg
+  - 2026-05-12  HbA1c: 7.1%
+  - 2026-05-12  eGFR: 133.6 mL/min/1.73m2
+  - 2026-05-12  eGFR: 79.6 mL/min/1.73m2
+  - 2026-05-19  eGFR: 66.6 mL/min/1.73m2
+  - 2026-05-12  Serum creatinine: 1.8 mg/dL
+  - 2026-05-12  Serum creatinine: 0.7 mg/dL
+  - 2026-05-19  Serum creatinine: 3.2 mg/dL
+  - 2026-05-12  Urine albumin/creatinine ratio: 15.1 mg/g (A1)
+  - 2026-05-12  Urine protein (dipstick): +
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-01-13  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+  - 2025-12-09  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+
+Most recent results before review period:
+  - 2025-05-06  HbA1c: 7.1%
+  - 2025-05-07  eGFR: 70.7 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Simvastatin 10 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]
+  - lisinopril 10 MG Oral Tablet

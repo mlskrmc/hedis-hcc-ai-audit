@@ -1,0 +1,30 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: a6700750   Age: 47   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Fibromyalgia (disorder) (onset 2014-02-06)
+  - Chronic low back pain (finding) (onset 2014-02-06)
+  - Chronic pain (finding) (onset 2014-02-06)
+  - Essential hypertension (disorder) (onset 2019-04-23)
+  - Body mass index 30+ - obesity (finding) (onset 2022-02-08)
+  - Acute infective cystitis (disorder) (onset 2026-11-27)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-06-02  wellness: General examination of patient (procedure)
+  - 2026-11-27  ambulatory: Encounter for symptom (procedure)
+
+Results in review period:
+  - 2026-06-02  Blood pressure: 132/95 mmHg
+  - 2026-06-02  eGFR: 141.2 mL/min/1.73m2
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-05-27  eGFR: 93.2 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - sulfamethoxazole 800 MG / trimethoprim 160 MG Oral Tablet (stopped 2026-11-29)

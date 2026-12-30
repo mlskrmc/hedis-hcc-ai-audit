@@ -1,0 +1,50 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: d11dc16d   Age: 84   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Essential hypertension (disorder) (onset 1973-03-30)
+  - Body mass index 30+ - obesity (finding) (onset 1985-06-07)
+  - Prediabetes (finding) (onset 1992-06-05)
+  - Metabolic syndrome X (disorder) (onset 1992-06-05)
+  - Loss of teeth (disorder) (onset 1997-09-05)
+  - Ischemic heart disease (disorder) (onset 2004-09-24)
+  - Acute ST segment elevation myocardial infarction (disorder) (onset 2017-09-09)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 2023-01-06)
+  - Chronic kidney disease stage 1 (disorder) (onset 2023-01-06)
+  - Malignant neoplasm of breast (disorder) (onset 2024-12-29)
+
+Visits in review period: 6 (ambulatory 5, wellness 1)
+  - 2026-02-22  ambulatory: Postoperative follow-up visit (procedure)
+  - 2026-06-01  ambulatory: Postoperative follow-up visit (procedure)
+  - 2026-06-01  ambulatory: Screening surveillance (regime/therapy)
+  - 2026-06-01  ambulatory: Gynecology service (qualifier value)
+  - 2026-09-23  ambulatory: Postoperative follow-up visit (procedure)
+
+Results in review period:
+  - 2026-01-30  Blood pressure: 123/78 mmHg
+  - 2026-01-30  HbA1c: 3%
+  - 2026-01-30  eGFR: 114.1 mL/min/1.73m2
+  - 2026-01-30  eGFR: 79.9 mL/min/1.73m2
+  - 2026-01-30  Serum creatinine: 1.6 mg/dL
+  - 2026-01-30  Serum creatinine: 0.7 mg/dL
+  - 2026-01-30  Urine protein (dipstick): +
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-05-02  HbA1c: 2.8%
+  - 2025-05-02  eGFR: 100.7 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - 24 HR metoprolol succinate 200 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - aspirin 81 MG Oral Tablet
+  - atorvastatin 10 MG Oral Tablet
+  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]
+  - lisinopril 10 MG Oral Tablet
+  - prasugrel 10 MG Oral Tablet

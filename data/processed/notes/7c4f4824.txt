@@ -1,0 +1,43 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 7c4f4824   Age: 77   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Asthma (disorder) (onset 1969-03-02)
+  - Body mass index 30+ - obesity (finding) (onset 1980-12-21)
+  - Essential hypertension (disorder) (onset 1985-06-02)
+  - Chronic sinusitis (disorder) (onset 2013-01-11)
+  - Ischemic heart disease (disorder) (onset 2024-10-27)
+  - Polyp of colon (disorder) (onset 2026-01-02)
+  - Infection of tooth (disorder) (onset 2026-02-09)
+  - Loss of teeth (disorder) (onset 2026-02-15)
+  - Viral sinusitis (disorder) (onset 2026-07-20)
+
+Visits in review period: 6 (ambulatory 5, wellness 1)
+  - 2026-01-26  wellness: General examination of patient (procedure)
+  - 2026-02-09  ambulatory: Encounter for check up (procedure)
+  - 2026-02-16  ambulatory: Encounter for problem (procedure)
+  - 2026-03-02  ambulatory: Follow-up encounter (procedure)
+  - 2026-07-20  ambulatory: Encounter for symptom (procedure)
+
+Results in review period:
+  - 2026-01-26  Blood pressure: 105/71 mmHg
+  - 2026-01-26  eGFR: 147.1 mL/min/1.73m2
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2024-11-14  HbA1c: 5.3%
+  - 2025-01-20  eGFR: 158.1 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - albuterol 0.83 MG/ML Inhalation Solution
+  - amLODIPine 2.5 MG Oral Tablet
+  - budesonide 0.25 MG/ML Inhalation Suspension
+  - lisinopril 10 MG Oral Tablet

@@ -1,0 +1,36 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: d2a52e51   Age: 50   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Sleep disorder (disorder) (onset 2007-02-13)
+  - Obstructive sleep apnea syndrome (disorder) (onset 2007-02-26)
+  - Essential hypertension (disorder) (onset 2010-05-08)
+  - Osteoarthritis of knee (disorder) (onset 2013-06-14)
+  - Chronic intractable migraine without aura (disorder) (onset 2013-10-21)
+  - Anemia (disorder) (onset 2026-08-08)
+  - Prediabetes (finding) (onset 2026-08-08)
+  - Gingivitis (disorder) (onset 2026-08-09)
+  - Primary dental caries (disorder) (onset 2026-08-30)
+
+Visits in review period: 3 (ambulatory 2, wellness 1)
+  - 2026-08-09  wellness: General examination of patient (procedure)
+  - 2026-08-16  ambulatory: Encounter for problem (procedure)
+  - 2026-08-30  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-08-09  Blood pressure: 119/66 mmHg
+  - 2026-08-09  HbA1c: 6%
+  - 2026-08-09  eGFR: 117.7 mL/min/1.73m2
+  - 2026-08-09  Serum creatinine: 1.1 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-08-03  eGFR: 81.1 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet

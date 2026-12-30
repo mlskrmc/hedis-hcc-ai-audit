@@ -1,0 +1,44 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: b5510a0d   Age: 77   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Prediabetes (finding) (onset 1983-08-28)
+  - Anemia (disorder) (onset 1986-08-31)
+  - Body mass index 30+ - obesity (finding) (onset 1986-08-31)
+  - Essential hypertension (disorder) (onset 1995-06-25)
+  - Metabolic syndrome X (disorder) (onset 1997-07-06)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 2004-08-15)
+  - Chronic kidney disease stage 1 (disorder) (onset 2004-08-15)
+  - Chronic kidney disease stage 2 (disorder) (onset 2009-09-13)
+  - Microalbuminuria due to type 2 diabetes mellitus (disorder) (onset 2009-09-13)
+  - Hyperlipidemia (disorder) (onset 2020-09-27)
+
+Visits in review period: 2 (outpatient 1, ambulatory 1)
+  - 2026-06-01  outpatient: Encounter for check up (procedure)
+  - 2026-11-13  ambulatory: Follow-up encounter (procedure)
+
+Results in review period:
+  - 2026-06-01  Blood pressure: 103/90 mmHg
+  - 2026-06-01  HbA1c: 3.3%
+  - 2026-06-01  eGFR: 77.4 mL/min/1.73m2
+  - 2026-06-01  eGFR: 45.5 mL/min/1.73m2
+  - 2026-11-13  eGFR: 82.2 mL/min/1.73m2
+  - 2026-06-01  Serum creatinine: 2 mg/dL
+  - 2026-06-01  Serum creatinine: 1.1 mg/dL
+  - 2026-11-13  Serum creatinine: 2.8 mg/dL
+  - 2026-06-01  Urine protein (dipstick): ++
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-12-15  HbA1c: 3.2%
+  - 2025-12-15  eGFR: 44 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Simvastatin 10 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]
+  - lisinopril 10 MG Oral Tablet

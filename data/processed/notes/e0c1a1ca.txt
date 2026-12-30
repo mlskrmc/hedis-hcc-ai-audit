@@ -1,0 +1,25 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: e0c1a1ca   Age: 53   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 2002-02-05)
+  - Sepsis (disorder) (onset 2007-12-22)
+  - Septic shock (disorder) (onset 2007-12-22)
+  - Recurrent urinary tract infection (disorder) (onset 2011-04-06)
+  - Diabetes mellitus type 2 (disorder) (onset 2025-12-09)
+  - Metabolic syndrome X (disorder) (onset 2025-12-09)
+
+Visits in review period: 0 ()
+
+Results in review period:
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-12-10  HbA1c: 7.5%
+  - 2025-12-10  eGFR: 141.3 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet

@@ -1,0 +1,37 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 7d5d483d   Age: 74   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Prediabetes (finding) (onset 1980-04-26)
+  - Diabetes mellitus type 2 (disorder) (onset 1983-04-30)
+  - Hypertriglyceridemia (disorder) (onset 1986-05-03)
+  - Essential hypertension (disorder) (onset 1986-05-03)
+  - Metabolic syndrome X (disorder) (onset 1986-05-03)
+  - Body mass index 30+ - obesity (finding) (onset 1994-06-18)
+  - Hyperglycemia (disorder) (onset 1995-06-24)
+  - Sepsis (disorder) (onset 2009-09-16)
+  - Ischemic heart disease (disorder) (onset 2013-10-05)
+
+Visits in review period: 1 (ambulatory 1)
+  - 2026-05-03  ambulatory: Ophthalmic examination and evaluation (procedure)
+
+Results in review period:
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-06-07  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+  - 2026-05-03  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+
+Most recent results before review period:
+  - 2025-12-13  HbA1c: 5.3%
+  - 2025-12-13  eGFR: 83.9 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - Vitamin B12 5 MG/ML Injectable Solution
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-05-03)

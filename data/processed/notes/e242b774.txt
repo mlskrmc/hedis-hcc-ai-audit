@@ -1,0 +1,31 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: e242b774   Age: 50   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Essential hypertension (disorder) (onset 2004-11-18)
+  - Chronic pain (finding) (onset 2014-02-01)
+  - Chronic low back pain (finding) (onset 2014-02-01)
+  - Body mass index 30+ - obesity (finding) (onset 2026-03-19)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-03-20  wellness: General examination of patient (procedure)
+  - 2026-09-11  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-03-20  Blood pressure: 125/79 mmHg
+  - 2026-03-20  eGFR: 134.6 mL/min/1.73m2
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-03-14  eGFR: 126.5 mL/min/1.73m2
+
+Medications active during review period:
+  - 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule
+  - Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  - Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet

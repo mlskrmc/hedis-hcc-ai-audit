@@ -1,0 +1,48 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: c93e52d6   Age: 56   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Anemia (disorder) (onset 1998-08-02)
+  - Prediabetes (finding) (onset 1998-08-02)
+  - Chronic obstructive bronchitis (disorder) (onset 2001-08-05)
+  - Body mass index 30+ - obesity (finding) (onset 2017-02-26)
+  - Diabetes mellitus type 2 (disorder) (onset 2024-04-07)
+  - Hypertriglyceridemia (disorder) (onset 2025-04-13)
+  - Metabolic syndrome X (disorder) (onset 2025-04-13)
+  - Essential hypertension (disorder) (onset 2025-04-13)
+  - Acute infective cystitis (disorder) (onset 2026-10-11)
+
+Visits in review period: 5 (ambulatory 3, wellness 1, emergency 1)
+  - 2026-03-26  ambulatory: Ophthalmic examination and evaluation (procedure)
+  - 2026-04-19  wellness: General examination of patient (procedure)
+  - 2026-05-03  ambulatory: Encounter for check up (procedure)
+  - 2026-10-11  ambulatory: Encounter for symptom (procedure)
+  - 2026-10-12  emergency: Encounter for problem (procedure)
+
+Results in review period:
+  - 2026-04-19  Blood pressure: 124/94 mmHg
+  - 2026-10-12  Blood pressure: 111/86 mmHg
+  - 2026-04-19  HbA1c: 6.9%
+  - 2026-04-19  eGFR: 85.4 mL/min/1.73m2
+  - 2026-04-19  Serum creatinine: 1.4 mg/dL
+  - 2026-04-19  Urine albumin/creatinine ratio: 2.1 mg/g (A1)
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-03-31  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+  - 2026-03-26  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+
+Most recent results before review period:
+  - 2025-04-13  HbA1c: 6.9%
+  - 2025-04-13  eGFR: 130.9 mL/min/1.73m2
+
+Medications active during review period:
+  - 60 ACTUAT Fluticasone propionate 0.25 MG/ACTUAT / salmeterol 0.05 MG/ACTUAT Dry Powder Inhaler
+  - Hydrocortisone 10 MG/ML Topical Cream
+  - Loratadine 10 MG Oral Tablet
+  - NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector
+  - Vitamin B12 5 MG/ML Injectable Solution
+  - albuterol 5 MG/ML Inhalation Solution
+  - amoxicillin 875 MG / clavulanate 125 MG Oral Tablet (stopped 2026-10-13)
+  - lisinopril 10 MG Oral Tablet
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-03-26)

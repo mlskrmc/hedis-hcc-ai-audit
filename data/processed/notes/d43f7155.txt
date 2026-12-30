@@ -1,0 +1,42 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: d43f7155   Age: 59   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Asthma (disorder) (onset 1986-06-15)
+  - Prediabetes (finding) (onset 1986-06-17)
+  - Anemia (disorder) (onset 1986-07-15)
+  - Body mass index 30+ - obesity (finding) (onset 2005-10-04)
+  - Chronic sinusitis (disorder) (onset 2013-03-13)
+  - Localized  primary osteoarthritis of the hand (disorder) (onset 2020-07-01)
+  - Essential hypertension (disorder) (onset 2024-10-22)
+  - Concussion injury of brain (disorder) (onset 2026-06-21)
+  - Concussion with no loss of consciousness (disorder) (onset 2026-06-21)
+
+Visits in review period: 6 (ambulatory 3, emergency 2, wellness 1)
+  - 2026-05-20  ambulatory: Asthma follow-up (regime/therapy)
+  - 2026-06-21  emergency: Emergency room admission (procedure)
+  - 2026-08-15  ambulatory: Encounter for check up (procedure)
+  - 2026-11-16  emergency: Emergency hospital admission for asthma (procedure)
+  - 2026-11-19  ambulatory: Asthma follow-up (regime/therapy)
+
+Results in review period:
+  - 2026-01-27  Blood pressure: 124/105 mmHg
+  - 2026-01-27  HbA1c: 6%
+  - 2026-01-27  eGFR: 119.9 mL/min/1.73m2
+  - 2026-01-27  Serum creatinine: 1 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-05-20  HbA1c: 6.2%
+  - 2025-05-20  eGFR: 92.4 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - NDA021457 200 ACTUAT albuterol 0.09 MG/ACTUAT Metered Dose Inhaler [ProAir]
+  - Naproxen sodium 220 MG Oral Tablet
+  - budesonide 0.25 MG/ML Inhalation Suspension
+  - diphenhydrAMINE Hydrochloride 25 MG Oral Tablet
+  - doxycycline hyclate 100 MG

@@ -1,0 +1,44 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: cb1b0022   Age: 80   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Sepsis (disorder) (onset 1981-04-03)
+  - Prediabetes (finding) (onset 1983-05-27)
+  - Essential hypertension (disorder) (onset 1992-03-27)
+  - Loss of teeth (disorder) (onset 2002-06-14)
+  - Ischemic heart disease (disorder) (onset 2022-09-16)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 2024-09-27)
+  - Chronic kidney disease stage 1 (disorder) (onset 2024-09-27)
+
+Visits in review period: 4 (ambulatory 3, wellness 1)
+  - 2026-07-27  ambulatory: Encounter for problem (procedure)
+  - 2026-08-17  ambulatory: Follow-up encounter (procedure)
+  - 2026-10-09  wellness: General examination of patient (procedure)
+  - 2026-10-23  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-10-09  Blood pressure: 107/83 mmHg
+  - 2026-10-09  HbA1c: 3.2%
+  - 2026-10-09  eGFR: 99.9 mL/min/1.73m2
+  - 2026-10-09  eGFR: 62.6 mL/min/1.73m2
+  - 2026-10-09  Serum creatinine: 1.6 mg/dL
+  - 2026-10-09  Serum creatinine: 0.8 mg/dL
+  - 2026-10-09  Urine protein (dipstick): +
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-10-03  HbA1c: 2.9%
+  - 2025-10-03  eGFR: 70.8 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]
+  - lisinopril 10 MG Oral Tablet
+  - sodium fluoride 0.0272 MG/MG Oral Gel (stopped 2026-10-23)

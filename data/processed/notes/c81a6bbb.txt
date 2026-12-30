@@ -1,0 +1,43 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: c81a6bbb   Age: 65   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 2003-03-28)
+  - Sleep disorder (disorder) (onset 2004-03-06)
+  - Sleep apnea (disorder) (onset 2004-03-27)
+  - Essential hypertension (disorder) (onset 2005-04-01)
+  - Hyperlipidemia (disorder) (onset 2008-04-18)
+  - Chronic pain (finding) (onset 2014-02-02)
+  - Chronic low back pain (finding) (onset 2014-02-02)
+  - Ischemic heart disease (disorder) (onset 2019-06-21)
+
+Visits in review period: 3 (ambulatory 2, wellness 1)
+  - 2026-08-01  wellness: General examination of patient (procedure)
+  - 2026-08-08  ambulatory: Follow-up encounter (procedure)
+  - 2026-08-15  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-08-01  Blood pressure: 127/82 mmHg
+  - 2026-08-01  eGFR: 91.4 mL/min/1.73m2
+  - 2026-08-08  eGFR: 73.9 mL/min/1.73m2
+  - 2026-08-08  Serum creatinine: 2.6 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-07-27  eGFR: 85 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet
+  - Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  - Acetaminophen 325 MG Oral Tablet [Tylenol]
+  - Clopidogrel 75 MG Oral Tablet
+  - Ibuprofen 400 MG Oral Tablet [Ibu]
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 10 MG Oral Tablet
+  - Simvastatin 20 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - sodium fluoride 0.0272 MG/MG Oral Gel (stopped 2026-08-15)

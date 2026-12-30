@@ -1,0 +1,63 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: ef148ea5   Age: 81   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Major depressive disorder (disorder) (onset 1964-06-08)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 1982-07-12)
+  - Essential hypertension (disorder) (onset 1982-07-12)
+  - Microalbuminuria due to type 2 diabetes mellitus (disorder) (onset 1983-07-18)
+  - Proteinuria due to type 2 diabetes mellitus (disorder) (onset 1990-10-22)
+  - Prediabetes (finding) (onset 1993-09-13)
+  - Ischemic heart disease (disorder) (onset 1997-10-06)
+  - Atrial fibrillation (disorder) (onset 2004-11-15)
+  - Osteoporosis (disorder) (onset 2005-11-21)
+  - Hyperlipidemia (disorder) (onset 2009-12-14)
+  - Chronic kidney disease stage 1 (disorder) (onset 2013-12-16)
+  - Acute non-ST segment elevation myocardial infarction (disorder) (onset 2017-04-05)
+  - Chronic kidney disease stage 2 (disorder) (onset 2020-02-17)
+
+Visits in review period: 2 (wellness 1, outpatient 1)
+  - 2026-03-23  wellness: General examination of patient (procedure)
+  - 2026-05-18  outpatient: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-03-23  Blood pressure: 114/66 mmHg
+  - 2026-05-18  Blood pressure: 115/63 mmHg
+  - 2026-03-23  HbA1c: 2.9%
+  - 2026-05-18  HbA1c: 3.3%
+  - 2026-03-23  eGFR: 72.2 mL/min/1.73m2
+  - 2026-03-23  eGFR: 33.3 mL/min/1.73m2
+  - 2026-05-18  eGFR: 74.7 mL/min/1.73m2
+  - 2026-05-18  eGFR: 36.7 mL/min/1.73m2
+  - 2026-03-23  Serum creatinine: 1.8 mg/dL
+  - 2026-03-23  Serum creatinine: 2.2 mg/dL
+  - 2026-05-18  Serum creatinine: 1.9 mg/dL
+  - 2026-05-18  Serum creatinine: 1.9 mg/dL
+  - 2026-03-23  Urine protein (dipstick): ++
+  - 2026-05-18  Urine protein (dipstick): ++
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-12-15  HbA1c: 3.1%
+  - 2025-12-31  eGFR: 68.2 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - 24 HR tacrolimus 1 MG Extended Release Oral Tablet [Envarsus]
+  - Alendronic acid 10 MG Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Digoxin 0.125 MG Oral Tablet
+  - FLUoxetine 20 MG Oral Capsule
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 10 MG Oral Tablet
+  - Simvastatin 20 MG Oral Tablet
+  - Warfarin Sodium 5 MG Oral Tablet
+  - aspirin 81 MG Oral Tablet
+  - atorvastatin 40 MG Oral Tablet
+  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]
+  - lisinopril 20 MG Oral Tablet
+  - verapamil hydrochloride 80 MG Oral Tablet [Calan]

@@ -1,0 +1,50 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: f135d8ad   Age: 83   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 1966-01-25)
+  - Prediabetes (finding) (onset 1972-02-01)
+  - Anemia (disorder) (onset 1977-09-27)
+  - Ischemic heart disease (disorder) (onset 1990-01-23)
+  - Atrial fibrillation (disorder) (onset 1993-11-23)
+  - Diabetes mellitus type 2 (disorder) (onset 1999-12-28)
+  - Hyperglycemia (disorder) (onset 2000-06-13)
+  - Metabolic syndrome X (disorder) (onset 2000-06-13)
+  - Hypertriglyceridemia (disorder) (onset 2000-06-13)
+  - Osteoporosis (disorder) (onset 2004-01-20)
+  - Chronic low back pain (finding) (onset 2014-02-06)
+  - Chronic pain (finding) (onset 2014-02-06)
+  - Chronic sinusitis (disorder) (onset 2017-06-11)
+  - Hyperlipidemia (disorder) (onset 2022-05-03)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-05-26  wellness: General examination of patient (procedure)
+  - 2026-06-02  ambulatory: Follow-up encounter (procedure)
+
+Results in review period:
+  - 2026-05-26  Blood pressure: 99/77 mmHg
+  - 2026-05-26  HbA1c: 6.4%
+  - 2026-05-26  eGFR: 158.1 mL/min/1.73m2
+  - 2026-06-02  eGFR: 84.9 mL/min/1.73m2
+  - 2026-05-26  Serum creatinine: 0.8 mg/dL
+  - 2026-06-02  Serum creatinine: 2.7 mg/dL
+  - 2026-05-26  Urine albumin/creatinine ratio: 0.9 mg/g (A1)
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-05-20  HbA1c: 6.4%
+  - 2025-05-23  eGFR: 78.4 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Alendronic acid 10 MG Oral Tablet
+  - Digoxin 0.125 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 10 MG Oral Tablet
+  - Vitamin B12 5 MG/ML Injectable Solution
+  - Warfarin Sodium 5 MG Oral Tablet
+  - verapamil hydrochloride 80 MG Oral Tablet [Calan]

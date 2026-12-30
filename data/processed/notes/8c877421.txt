@@ -1,0 +1,36 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 8c877421   Age: 48   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Chronic sinusitis (disorder) (onset 1993-01-29)
+  - Prediabetes (finding) (onset 2010-01-27)
+  - Anemia (disorder) (onset 2013-01-30)
+  - Body mass index 30+ - obesity (finding) (onset 2016-02-03)
+  - Diabetes mellitus type 2 (disorder) (onset 2020-11-25)
+  - Metabolic syndrome X (disorder) (onset 2020-11-25)
+  - Hypertriglyceridemia (disorder) (onset 2022-11-30)
+  - Essential hypertension (disorder) (onset 2022-11-30)
+  - Gingivitis (disorder) (onset 2025-12-17)
+  - Gingival disease (disorder) (onset 2025-12-31)
+
+Visits in review period: 2 (ambulatory 2)
+  - 2026-01-01  ambulatory: Encounter for check up (procedure)
+  - 2026-10-10  ambulatory: Ophthalmic examination and evaluation (procedure)
+
+Results in review period:
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-11-14  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+  - 2026-10-10  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+
+Most recent results before review period:
+  - 2025-12-18  HbA1c: 7%
+  - 2025-12-18  eGFR: 129.5 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - diphenhydrAMINE Hydrochloride 25 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-10-10)
