@@ -1,0 +1,20 @@
+field,cases,agreement
+gsd_gap,69,0.565
+cbp_gap,115,0.93
+hcc37_supported,57,0.737
+ckd_coded,24,0.708
+ckd_finding,47,0.213
+ckd_suspect_uncoded,131,0.916
+dq_any,131,0.733
+alert_critical,131,0.954
+hyperglycemia_stale,131,0.939
+ked_gap,71,0.887
+eed_gap,69,0.652
+retinopathy_finding,13,0.538
+dm_albuminuria_uncoded,131,1.0
+possible_aki_query,131,0.969
+overtreatment_query,131,0.893
+prior_critical_unaddressed,131,0.977
+icd10_exact_match,131,0.374
+hcc_exact_match,131,0.656
+unsupported_hccs_added_after_v28_hierarchy (count),25,26.0
