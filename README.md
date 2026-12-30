@@ -72,7 +72,7 @@ What this project adds: HEDIS care gaps, HCC risk-adjustment support and patient
 
 ## From audit to tool
 
-The rules from this review run in a small web tool that audits a pasted chart summary and checks each AI-suggested code against them (same output as `src/build_dataset.py` on all 131 charts). The intended workflow: **AI-assisted auditing, not autonomous clinical auditing.**
+The rules from this review run in a small web tool ([try it](https://claude.ai/artifact/24VnawKrsfoBMASvQkndMd), sample synthetic charts included) that audits a pasted chart summary and checks each AI-suggested code against them (same output as `src/build_dataset.py` on all 131 charts). The intended workflow: **AI-assisted auditing, not autonomous clinical auditing.**
 
 ## Cohort
 
