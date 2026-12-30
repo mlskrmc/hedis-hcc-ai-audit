@@ -1,0 +1,4 @@
+pandas>=2.0
+google-genai>=1.0   # free option: Gemini
+openai>=1.40        # free option: Groq (OpenAI-compatible)
+anthropic>=0.40     # paid option
