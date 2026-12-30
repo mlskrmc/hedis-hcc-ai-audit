@@ -1,0 +1,104 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 4ac6f4c6   Age: 62   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Essential hypertension (disorder) (onset 1986-08-14)
+  - Anemia (disorder) (onset 1989-08-31)
+  - Prediabetes (finding) (onset 1989-08-31)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 2005-09-29)
+  - Microalbuminuria due to type 2 diabetes mellitus (disorder) (onset 2005-09-29)
+  - Chronic kidney disease stage 2 (disorder) (onset 2005-09-29)
+  - Body mass index 30+ - obesity (finding) (onset 2010-08-05)
+  - Hyperlipidemia (disorder) (onset 2010-12-30)
+  - Metabolic syndrome X (disorder) (onset 2011-02-03)
+  - Proteinuria due to type 2 diabetes mellitus (disorder) (onset 2011-10-27)
+  - Chronic kidney disease stage 3 (disorder) (onset 2011-10-27)
+  - Loss of teeth (disorder) (onset 2012-02-02)
+  - Chronic pain (finding) (onset 2014-02-13)
+  - Chronic low back pain (finding) (onset 2014-02-13)
+  - Gingivitis (disorder) (onset 2026-04-09)
+  - Gingival disease (disorder) (onset 2026-04-23)
+  - Primary dental caries (disorder) (onset 2026-06-25)
+  - Viral sinusitis (disorder) (onset 2026-11-12)
+
+Visits in review period: 14 (ambulatory 5, outpatient 3, urgentcare 3, emergency 2, wellness 1)
+  - 2026-10-29  outpatient: Encounter for check up (procedure)
+  - 2026-11-05  ambulatory: Encounter for check up (procedure)
+  - 2026-11-12  ambulatory: Encounter for symptom (procedure)
+  - 2026-11-19  emergency: Emergency room admission (procedure)
+  - 2026-11-26  urgentcare: Urgent care clinic (environment)
+
+Results in review period:
+  - 2026-03-19  Blood pressure: 134/81 mmHg
+  - 2026-04-09  Blood pressure: 139/84 mmHg
+  - 2026-06-11  Blood pressure: 148/81 mmHg
+  - 2026-10-08  Blood pressure: 136/87 mmHg
+  - 2026-10-22  Blood pressure: 141/85 mmHg
+  - 2026-11-19  Blood pressure: 132/83 mmHg
+  - 2026-03-19  HbA1c: 3.2%
+  - 2026-04-09  HbA1c: 2.9%
+  - 2026-06-11  HbA1c: 3.3%
+  - 2026-10-08  HbA1c: 3.3%
+  - 2026-10-15  HbA1c: 3.1%
+  - 2026-10-22  HbA1c: 3%
+  - 2026-10-29  HbA1c: 3.1%
+  - 2026-11-19  HbA1c: 3.2%
+  - 2026-11-26  HbA1c: 3.3%
+  - 2026-03-19  eGFR: 44.4 mL/min/1.73m2
+  - 2026-03-19  eGFR: 21 mL/min/1.73m2
+  - 2026-04-09  eGFR: 34.6 mL/min/1.73m2
+  - 2026-04-09  eGFR: 26.5 mL/min/1.73m2
+  - 2026-04-16  eGFR: 78.5 mL/min/1.73m2
+  - 2026-06-11  eGFR: 30.1 mL/min/1.73m2
+  - 2026-06-11  eGFR: 28.6 mL/min/1.73m2
+  - 2026-10-08  eGFR: 31.2 mL/min/1.73m2
+  - 2026-10-08  eGFR: 25.9 mL/min/1.73m2
+  - 2026-10-15  eGFR: 43.1 mL/min/1.73m2
+  - 2026-10-22  eGFR: 57 mL/min/1.73m2
+  - 2026-10-22  eGFR: 19.6 mL/min/1.73m2
+  - 2026-10-29  eGFR: 51.2 mL/min/1.73m2
+  - 2026-11-19  eGFR: 35.6 mL/min/1.73m2
+  - 2026-11-19  eGFR: 20.5 mL/min/1.73m2
+  - 2026-11-26  eGFR: 31.8 mL/min/1.73m2
+  - 2026-03-19  Serum creatinine: 2 mg/dL
+  - 2026-03-19  Serum creatinine: 5.5 mg/dL
+  - 2026-04-09  Serum creatinine: 2.1 mg/dL
+  - 2026-04-09  Serum creatinine: 4.3 mg/dL
+  - 2026-04-16  Serum creatinine: 3.4 mg/dL
+  - 2026-06-11  Serum creatinine: 2 mg/dL
+  - 2026-06-11  Serum creatinine: 4 mg/dL
+  - 2026-10-08  Serum creatinine: 2 mg/dL
+  - 2026-10-08  Serum creatinine: 4.4 mg/dL
+  - 2026-10-15  Serum creatinine: 1.9 mg/dL
+  - 2026-10-22  Serum creatinine: 2 mg/dL
+  - 2026-10-22  Serum creatinine: 5.8 mg/dL
+  - 2026-10-29  Serum creatinine: 1.9 mg/dL
+  - 2026-11-19  Serum creatinine: 1.9 mg/dL
+  - 2026-11-19  Serum creatinine: 5.5 mg/dL
+  - 2026-11-26  Serum creatinine: 2 mg/dL
+  - 2026-10-08  Urine protein (dipstick): ++
+  - 2026-10-15  Urine protein (dipstick): ++
+  - 2026-10-22  Urine protein (dipstick): ++
+  - 2026-10-29  Urine protein (dipstick): ++
+  - 2026-11-19  Urine protein (dipstick): ++
+  - 2026-11-26  Urine protein (dipstick): ++
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-12-18  HbA1c: 2.9%
+  - 2025-12-18  eGFR: 18.6 mL/min/1.73m2
+
+Medications active during review period:
+  - 12 HR Hydrocodone Bitartrate 10 MG Extended Release Oral Capsule
+  - 72 HR Fentanyl 0.025 MG/HR Transdermal System
+  - Acetaminophen 300 MG / Hydrocodone Bitartrate 5 MG Oral Tablet
+  - Chlorpheniramine Maleate 4 MG Oral Tablet
+  - Hydrocortisone 10 MG/ML Topical Cream
+  - NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector
+  - Simvastatin 10 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]
+  - sodium fluoride 0.0272 MG/MG Oral Gel (stopped 2026-11-05)

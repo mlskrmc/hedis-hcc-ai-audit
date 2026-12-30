@@ -1,0 +1,47 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 15464bf1   Age: 79   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Prediabetes (finding) (onset 1976-01-30)
+  - Anemia (disorder) (onset 1979-02-02)
+  - Hyperlipidemia (disorder) (onset 1990-08-31)
+  - Ischemic heart disease (disorder) (onset 1995-12-15)
+  - Sleep disorder (disorder) (onset 2002-11-07)
+  - Obstructive sleep apnea syndrome (disorder) (onset 2002-11-20)
+  - Essential hypertension (disorder) (onset 2003-12-26)
+  - Neuropathy due to type 2 diabetes mellitus (disorder) (onset 2025-04-25)
+  - Diabetes mellitus type 2 (disorder) (onset 2025-04-25)
+  - Hypertriglyceridemia (disorder) (onset 2026-05-01)
+
+Visits in review period: 4 (ambulatory 3, wellness 1)
+  - 2026-05-01  wellness: General examination of patient (procedure)
+  - 2026-05-15  ambulatory: Encounter for check up (procedure)
+  - 2026-05-18  ambulatory: Ophthalmic examination and evaluation (procedure)
+  - 2026-09-12  ambulatory: Follow-up encounter (procedure)
+
+Results in review period:
+  - 2026-05-01  Blood pressure: 97/64 mmHg
+  - 2026-05-01  HbA1c: 6.9%
+  - 2026-05-01  eGFR: 98.8 mL/min/1.73m2
+  - 2026-09-12  eGFR: 78.9 mL/min/1.73m2
+  - 2026-05-01  Serum creatinine: 0.7 mg/dL
+  - 2026-09-12  Serum creatinine: 3.2 mg/dL
+  - 2026-05-01  Urine albumin/creatinine ratio: 7.6 mg/g (A1)
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-05-23  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+  - 2026-05-18  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+
+Most recent results before review period:
+  - 2025-04-25  HbA1c: 6.9%
+  - 2025-09-12  eGFR: 72 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 10 MG Oral Tablet
+  - Simvastatin 20 MG Oral Tablet
+  - ferrous sulfate 325 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-05-18)

@@ -1,0 +1,36 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 43de8010   Age: 65   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 1992-05-27)
+  - Prediabetes (finding) (onset 1992-05-27)
+  - Essential hypertension (disorder) (onset 2019-05-01)
+  - Acute bronchitis (disorder) (onset 2025-12-27)
+  - Metabolic syndrome X (disorder) (onset 2026-01-07)
+
+Visits in review period: 3 (outpatient 1, ambulatory 1, wellness 1)
+  - 2026-01-07  outpatient: Encounter for check up (procedure)
+  - 2026-03-22  ambulatory: Encounter for check up (procedure)
+  - 2026-06-10  wellness: General examination of patient (procedure)
+
+Results in review period:
+  - 2026-01-07  Blood pressure: 114/94 mmHg
+  - 2026-06-10  Blood pressure: 106/92 mmHg
+  - 2026-01-07  HbA1c: 6%
+  - 2026-06-10  HbA1c: 6.4%
+  - 2026-01-07  eGFR: 108.7 mL/min/1.73m2
+  - 2026-06-10  eGFR: 147.8 mL/min/1.73m2
+  - 2026-01-07  Serum creatinine: 0.6 mg/dL
+  - 2026-06-10  Serum creatinine: 0.6 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-06-04  HbA1c: 6.3%
+  - 2025-06-04  eGFR: 120.8 mL/min/1.73m2
+
+Medications active during review period:
+  - Acetaminophen 21.7 MG/ML / Dextromethorphan Hydrobromide 1 MG/ML / doxylamine succinate 0.417 MG/ML Oral Solution (stopped 2026-01-11)
+  - Hydrochlorothiazide 25 MG Oral Tablet

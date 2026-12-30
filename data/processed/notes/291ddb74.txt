@@ -1,0 +1,39 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 291ddb74   Age: 54   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Chronic sinusitis (disorder) (onset 1976-02-17)
+  - Body mass index 30+ - obesity (finding) (onset 2009-12-14)
+  - Essential hypertension (disorder) (onset 2012-10-01)
+  - Diabetes mellitus type 2 (disorder) (onset 2012-10-01)
+  - Anemia (disorder) (onset 2012-10-01)
+  - Metabolic syndrome X (disorder) (onset 2013-10-07)
+  - Hypertriglyceridemia (disorder) (onset 2013-10-07)
+  - Hyperglycemia (disorder) (onset 2013-10-07)
+  - Ischemic heart disease (disorder) (onset 2018-11-05)
+  - Sepsis (disorder) (onset 2020-12-07)
+
+Visits in review period: 0 ()
+
+Results in review period:
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-12-15  HbA1c: 5.6%
+  - 2025-12-15  eGFR: 106.9 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Hydrocortisone 10 MG/ML Topical Cream
+  - Loratadine 10 MG Oral Tablet
+  - NDA020800 0.3 ML Epinephrine 1 MG/ML Auto-Injector
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - Vitamin B12 5 MG/ML Injectable Solution
+  - amLODIPine 2.5 MG Oral Tablet

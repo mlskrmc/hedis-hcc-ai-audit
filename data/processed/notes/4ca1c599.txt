@@ -1,0 +1,34 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 4ca1c599   Age: 50   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Essential hypertension (disorder) (onset 2007-07-07)
+  - Body mass index 30+ - obesity (finding) (onset 2010-07-24)
+  - Prediabetes (finding) (onset 2012-05-05)
+  - Anemia (disorder) (onset 2012-05-05)
+  - Metabolic syndrome X (disorder) (onset 2012-05-05)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 2012-05-05)
+  - Proteinuria due to type 2 diabetes mellitus (disorder) (onset 2012-08-04)
+  - Microalbuminuria due to type 2 diabetes mellitus (disorder) (onset 2012-08-04)
+
+Visits in review period: 1 (wellness 1)
+  - 2026-11-07  wellness: General examination of patient (procedure)
+
+Results in review period:
+  - 2026-11-07  Blood pressure: 112/82 mmHg
+  - 2026-11-07  HbA1c: 2.8%
+  - 2026-11-07  eGFR: 85.2 mL/min/1.73m2
+  - 2026-11-07  Serum creatinine: 1.5 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-11-01  HbA1c: 3.2%
+  - 2025-11-01  eGFR: 157.3 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR tacrolimus 1 MG Extended Release Oral Tablet [Envarsus]
+  - amLODIPine 2.5 MG Oral Tablet
+  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]

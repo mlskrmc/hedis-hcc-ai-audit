@@ -1,0 +1,68 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 5af6af55   Age: 69   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Essential hypertension (disorder) (onset 2003-03-20)
+  - Ischemic heart disease (disorder) (onset 2003-03-20)
+  - Osteoarthritis of hip (disorder) (onset 2009-06-24)
+  - Chronic kidney disease stage 1 (disorder) (onset 2015-04-30)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 2015-04-30)
+  - Chronic kidney disease stage 2 (disorder) (onset 2017-12-14)
+  - Microalbuminuria due to type 2 diabetes mellitus (disorder) (onset 2017-12-14)
+  - Chronic sinusitis (disorder) (onset 2019-03-07)
+  - Hyperlipidemia (disorder) (onset 2020-06-25)
+  - Fracture of bone (disorder) (onset 2026-08-18)
+  - Fracture subluxation of wrist (disorder) (onset 2026-08-18)
+  - Gingivitis (disorder) (onset 2026-10-30)
+  - Primary dental caries (disorder) (onset 2026-11-13)
+
+Visits in review period: 8 (outpatient 4, ambulatory 2, wellness 1, emergency 1)
+  - 2026-08-07  outpatient: Encounter for check up (procedure)
+  - 2026-08-14  ambulatory: Follow-up encounter (procedure)
+  - 2026-08-19  emergency: Emergency room admission (procedure)
+  - 2026-10-30  outpatient: Encounter for check up (procedure)
+  - 2026-11-13  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-03-06  Blood pressure: 114/69 mmHg
+  - 2026-07-03  Blood pressure: 114/65 mmHg
+  - 2026-07-31  Blood pressure: 115/73 mmHg
+  - 2026-10-30  Blood pressure: 118/67 mmHg
+  - 2026-03-06  eGFR: 86.9 mL/min/1.73m2
+  - 2026-03-06  eGFR: 55.5 mL/min/1.73m2
+  - 2026-07-03  eGFR: 87.5 mL/min/1.73m2
+  - 2026-07-03  eGFR: 31.3 mL/min/1.73m2
+  - 2026-07-31  eGFR: 61.8 mL/min/1.73m2
+  - 2026-07-31  eGFR: 39.1 mL/min/1.73m2
+  - 2026-08-07  eGFR: 63.6 mL/min/1.73m2
+  - 2026-08-14  eGFR: 75.4 mL/min/1.73m2
+  - 2026-10-30  eGFR: 73.7 mL/min/1.73m2
+  - 2026-10-30  eGFR: 40.7 mL/min/1.73m2
+  - 2026-03-06  Serum creatinine: 2.1 mg/dL
+  - 2026-07-03  Serum creatinine: 1.8 mg/dL
+  - 2026-07-31  Serum creatinine: 1.8 mg/dL
+  - 2026-08-07  Serum creatinine: 2 mg/dL
+  - 2026-08-14  Serum creatinine: 3.5 mg/dL
+  - 2026-10-30  Serum creatinine: 2.1 mg/dL
+  - 2026-03-06  Urine protein (dipstick): ++
+  - 2026-07-03  Urine protein (dipstick): ++
+  - 2026-07-31  Urine protein (dipstick): ++
+  - 2026-08-07  Urine protein (dipstick): ++
+  - 2026-10-30  Urine protein (dipstick): ++
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-09-05  eGFR: 37.8 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Naproxen sodium 220 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 10 MG Oral Tablet
+  - Simvastatin 20 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet

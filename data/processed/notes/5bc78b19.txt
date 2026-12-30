@@ -1,0 +1,27 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 5bc78b19   Age: 63   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 2003-06-19)
+  - Primary fibromyalgia syndrome (disorder) (onset 2012-06-08)
+  - Essential hypertension (disorder) (onset 2021-11-25)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-01-02  wellness: General examination of patient (procedure)
+  - 2026-01-16  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-01-02  Blood pressure: 136/101 mmHg
+  - 2026-01-02  eGFR: 66.8 mL/min/1.73m2
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2024-12-27  eGFR: 90.3 mL/min/1.73m2
+
+Medications active during review period:
+  - Naproxen 500 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet
+  - sodium fluoride 0.0272 MG/MG Oral Gel (stopped 2026-01-16)

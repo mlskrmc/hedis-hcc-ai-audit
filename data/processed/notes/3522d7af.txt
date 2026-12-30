@@ -1,0 +1,30 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 3522d7af   Age: 71   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 40+ - severely obese (finding) (onset 1977-05-11)
+  - Body mass index 30+ - obesity (finding) (onset 1980-05-14)
+  - Prediabetes (finding) (onset 1980-05-14)
+  - Anemia (disorder) (onset 1983-05-18)
+  - Essential hypertension (disorder) (onset 2011-04-13)
+  - Metabolic syndrome X (disorder) (onset 2011-04-13)
+
+Visits in review period: 1 (wellness 1)
+  - 2026-07-08  wellness: General examination of patient (procedure)
+
+Results in review period:
+  - 2026-07-08  Blood pressure: 139/94 mmHg
+  - 2026-07-08  HbA1c: 6.2%
+  - 2026-07-08  eGFR: 150.3 mL/min/1.73m2
+  - 2026-07-08  Serum creatinine: 0.8 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-07-02  HbA1c: 6.1%
+  - 2025-07-02  eGFR: 125.9 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet

@@ -1,0 +1,130 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 387cd148   Age: 75   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 1991-05-11)
+  - Hyperlipidemia (disorder) (onset 1997-05-24)
+  - Essential hypertension (disorder) (onset 1999-05-29)
+  - Prediabetes (finding) (onset 1999-05-29)
+  - Anemia (disorder) (onset 2001-06-09)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 2004-01-10)
+  - Chronic kidney disease stage 1 (disorder) (onset 2004-01-10)
+  - Metabolic syndrome X (disorder) (onset 2004-01-10)
+  - Microalbuminuria due to type 2 diabetes mellitus (disorder) (onset 2007-03-24)
+  - Chronic kidney disease stage 2 (disorder) (onset 2007-03-24)
+  - Chronic kidney disease stage 3 (disorder) (onset 2007-07-14)
+  - Proteinuria due to type 2 diabetes mellitus (disorder) (onset 2007-07-14)
+  - Acute non-ST segment elevation myocardial infarction (disorder) (onset 2022-01-22)
+  - Alzheimer's disease (disorder) (onset 2024-12-28)
+  - Ischemic heart disease (disorder) (onset 2025-05-17)
+  - Gingivitis (disorder) (onset 2025-12-20)
+  - Primary dental caries (disorder) (onset 2026-02-07)
+  - Gingival disease (disorder) (onset 2026-02-07)
+
+Visits in review period: 23 (urgentcare 11, ambulatory 7, outpatient 3, emergency 1, wellness 1)
+  - 2026-09-26  ambulatory: Encounter for check up (procedure)
+  - 2026-10-10  urgentcare: Urgent care clinic (environment)
+  - 2026-10-31  wellness: General examination of patient (procedure)
+  - 2026-11-07  urgentcare: Urgent care clinic (environment)
+  - 2026-11-14  urgentcare: Urgent care clinic (environment)
+
+Results in review period:
+  - 2026-04-18  Blood pressure: 117/72 mmHg
+  - 2026-08-22  Blood pressure: 111/77 mmHg
+  - 2026-09-05  Blood pressure: 115/70 mmHg
+  - 2026-10-10  Blood pressure: 110/75 mmHg
+  - 2026-10-31  Blood pressure: 118/74 mmHg
+  - 2026-11-14  Blood pressure: 110/75 mmHg
+  - 2026-01-17  HbA1c: 3%
+  - 2026-01-24  HbA1c: 3.1%
+  - 2026-01-31  HbA1c: 3.1%
+  - 2026-02-21  HbA1c: 3.3%
+  - 2026-02-28  HbA1c: 3.1%
+  - 2026-03-21  HbA1c: 2.9%
+  - 2026-03-28  HbA1c: 3.3%
+  - 2026-04-18  HbA1c: 3%
+  - 2026-08-22  HbA1c: 3%
+  - 2026-08-29  HbA1c: 3%
+  - 2026-09-05  HbA1c: 3.4%
+  - 2026-09-12  HbA1c: 3.1%
+  - 2026-10-10  HbA1c: 3%
+  - 2026-10-31  HbA1c: 3.4%
+  - 2026-11-07  HbA1c: 3.1%
+  - 2026-11-14  HbA1c: 3.4%
+  - 2026-01-17  eGFR: 40.4 mL/min/1.73m2
+  - 2026-01-17  eGFR: 20.9 mL/min/1.73m2
+  - 2026-01-24  eGFR: 49.4 mL/min/1.73m2
+  - 2026-01-31  eGFR: 31.2 mL/min/1.73m2
+  - 2026-01-31  eGFR: 23.7 mL/min/1.73m2
+  - 2026-02-21  eGFR: 30.6 mL/min/1.73m2
+  - 2026-02-21  eGFR: 21.9 mL/min/1.73m2
+  - 2026-02-28  eGFR: 46.3 mL/min/1.73m2
+  - 2026-03-21  eGFR: 55.2 mL/min/1.73m2
+  - 2026-03-21  eGFR: 25.7 mL/min/1.73m2
+  - 2026-03-28  eGFR: 51.7 mL/min/1.73m2
+  - 2026-04-18  eGFR: 15.9 mL/min/1.73m2
+  - 2026-04-18  eGFR: 44.4 mL/min/1.73m2
+  - 2026-08-22  eGFR: 56 mL/min/1.73m2
+  - 2026-08-22  eGFR: 24.8 mL/min/1.73m2
+  - 2026-08-29  eGFR: 53.1 mL/min/1.73m2
+  - 2026-09-05  eGFR: 30.4 mL/min/1.73m2
+  - 2026-09-05  eGFR: 28.2 mL/min/1.73m2
+  - 2026-09-12  eGFR: 36.2 mL/min/1.73m2
+  - 2026-10-10  eGFR: 50.1 mL/min/1.73m2
+  - 2026-10-10  eGFR: 16.3 mL/min/1.73m2
+  - 2026-10-31  eGFR: 49.6 mL/min/1.73m2
+  - 2026-10-31  eGFR: 16.1 mL/min/1.73m2
+  - 2026-11-07  eGFR: 36.2 mL/min/1.73m2
+  - 2026-11-14  eGFR: 54.8 mL/min/1.73m2
+  - 2026-11-14  eGFR: 21.7 mL/min/1.73m2
+  - 2026-01-17  Serum creatinine: 2 mg/dL
+  - 2026-01-17  Serum creatinine: 3.5 mg/dL
+  - 2026-01-24  Serum creatinine: 1.9 mg/dL
+  - 2026-01-31  Serum creatinine: 1.9 mg/dL
+  - 2026-01-31  Serum creatinine: 3.1 mg/dL
+  - 2026-02-21  Serum creatinine: 2 mg/dL
+  - 2026-02-21  Serum creatinine: 3.4 mg/dL
+  - 2026-02-28  Serum creatinine: 1.9 mg/dL
+  - 2026-03-21  Serum creatinine: 2.1 mg/dL
+  - 2026-03-21  Serum creatinine: 2.9 mg/dL
+  - 2026-03-28  Serum creatinine: 2 mg/dL
+  - 2026-04-18  Serum creatinine: 4.6 mg/dL
+  - 2026-04-18  Serum creatinine: 1.9 mg/dL
+  - 2026-08-22  Serum creatinine: 1.9 mg/dL
+  - 2026-08-22  Serum creatinine: 2.9 mg/dL
+  - 2026-08-29  Serum creatinine: 2.1 mg/dL
+  - 2026-09-05  Serum creatinine: 2 mg/dL
+  - 2026-09-05  Serum creatinine: 2.6 mg/dL
+  - 2026-09-12  Serum creatinine: 1.9 mg/dL
+  - 2026-10-10  Serum creatinine: 2 mg/dL
+  - 2026-10-10  Serum creatinine: 4.4 mg/dL
+  - 2026-10-31  Serum creatinine: 2.1 mg/dL
+  - 2026-10-31  Serum creatinine: 4.5 mg/dL
+  - 2026-11-07  Serum creatinine: 2 mg/dL
+  - 2026-11-14  Serum creatinine: 2.1 mg/dL
+  - 2026-11-14  Serum creatinine: 3.4 mg/dL
+  - 2026-09-05  Urine protein (dipstick): ++
+  - 2026-09-12  Urine protein (dipstick): ++
+  - 2026-10-10  Urine protein (dipstick): ++
+  - 2026-10-31  Urine protein (dipstick): ++
+  - 2026-11-07  Urine protein (dipstick): ++
+  - 2026-11-14  Urine protein (dipstick): ++
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-12-20  HbA1c: 3.1%
+  - 2025-12-20  eGFR: 21.4 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Galantamine 4 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 10 MG Oral Tablet
+  - Simvastatin 20 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]
+  - sodium fluoride 0.0272 MG/MG Oral Gel (stopped 2026-09-26)

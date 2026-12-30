@@ -1,0 +1,26 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 60998e5f   Age: 45   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Chronic low back pain (finding) (onset 2014-02-04)
+  - Chronic pain (finding) (onset 2014-02-04)
+  - Essential hypertension (disorder) (onset 2015-05-31)
+  - Gingivitis (disorder) (onset 2026-08-02)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-08-02  wellness: General examination of patient (procedure)
+  - 2026-08-16  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-08-02  Blood pressure: 116/71 mmHg
+  - 2026-08-02  eGFR: 127 mL/min/1.73m2
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-07-27  eGFR: 145.9 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet

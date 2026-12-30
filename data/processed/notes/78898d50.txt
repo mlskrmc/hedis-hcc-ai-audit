@@ -1,0 +1,86 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 78898d50   Age: 73   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 1999-01-08)
+  - Diabetes mellitus type 2 (disorder) (onset 2004-12-31)
+  - Osteoarthritis of knee (disorder) (onset 2005-10-23)
+  - Essential hypertension (disorder) (onset 2006-01-06)
+  - Hypertriglyceridemia (disorder) (onset 2006-01-06)
+  - Metabolic syndrome X (disorder) (onset 2006-01-06)
+  - Anemia (disorder) (onset 2006-01-06)
+  - Ischemic heart disease (disorder) (onset 2011-02-04)
+  - Neuropathy due to type 2 diabetes mellitus (disorder) (onset 2022-04-08)
+  - Aortic valve regurgitation (disorder) (onset 2023-12-02)
+  - Nonproliferative diabetic retinopathy due to type II diabetes mellitus (onset 2024-04-22)
+  - Alzheimer's disease (disorder) (onset 2025-05-31)
+  - Viral sinusitis (disorder) (onset 2026-04-10)
+  - Gingivitis (disorder) (onset 2026-08-21)
+
+Visits in review period: 16 (urgentcare 6, ambulatory 4, outpatient 4, emergency 1, wellness 1)
+  - 2026-08-21  outpatient: Encounter for check up (procedure)
+  - 2026-08-28  ambulatory: Encounter for symptom (procedure)
+  - 2026-09-04  urgentcare: Urgent care clinic (environment)
+  - 2026-09-11  outpatient: Encounter for check up (procedure)
+  - 2026-09-18  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-03-13  Blood pressure: 126/72 mmHg
+  - 2026-03-27  Blood pressure: 122/74 mmHg
+  - 2026-05-01  Blood pressure: 118/76 mmHg
+  - 2026-08-07  Blood pressure: 133/79 mmHg
+  - 2026-08-21  Blood pressure: 118/81 mmHg
+  - 2026-09-04  Blood pressure: 126/73 mmHg
+  - 2026-02-27  HbA1c: 6.8%
+  - 2026-03-06  HbA1c: 6.8%
+  - 2026-03-13  HbA1c: 6.8%
+  - 2026-03-20  HbA1c: 6.8%
+  - 2026-03-27  HbA1c: 6.8%
+  - 2026-04-03  HbA1c: 6.8%
+  - 2026-05-01  HbA1c: 6.8%
+  - 2026-08-07  HbA1c: 6.8%
+  - 2026-08-14  HbA1c: 6.8%
+  - 2026-08-21  HbA1c: 6.8%
+  - 2026-09-04  HbA1c: 6.8%
+  - 2026-09-11  HbA1c: 6.8%
+  - 2026-02-27  eGFR: 143.8 mL/min/1.73m2
+  - 2026-03-13  eGFR: 154.3 mL/min/1.73m2
+  - 2026-03-27  eGFR: 103.4 mL/min/1.73m2
+  - 2026-05-01  eGFR: 147.9 mL/min/1.73m2
+  - 2026-08-07  eGFR: 122.2 mL/min/1.73m2
+  - 2026-08-21  eGFR: 132.2 mL/min/1.73m2
+  - 2026-09-04  eGFR: 84.4 mL/min/1.73m2
+  - 2026-02-27  Serum creatinine: 0.8 mg/dL
+  - 2026-03-13  Serum creatinine: 0.8 mg/dL
+  - 2026-03-27  Serum creatinine: 0.8 mg/dL
+  - 2026-05-01  Serum creatinine: 0.8 mg/dL
+  - 2026-08-07  Serum creatinine: 0.8 mg/dL
+  - 2026-08-21  Serum creatinine: 0.8 mg/dL
+  - 2026-09-04  Serum creatinine: 0.9 mg/dL
+  - 2026-02-27  Urine albumin/creatinine ratio: 1.6 mg/g (A1)
+  - 2026-03-13  Urine albumin/creatinine ratio: 9.4 mg/g (A1)
+  - 2026-03-27  Urine albumin/creatinine ratio: 1.8 mg/g (A1)
+  - 2026-05-01  Urine albumin/creatinine ratio: 4 mg/g (A1)
+  - 2026-08-07  Urine albumin/creatinine ratio: 8.6 mg/g (A1)
+  - 2026-08-21  Urine albumin/creatinine ratio: 15.3 mg/g (A1)
+  - 2026-09-04  Urine albumin/creatinine ratio: 14.6 mg/g (A1)
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-03-18  Right eye: Mild non-proliferative retinopathy; Left eye: Mild non-proliferative retinopathy
+  - 2026-02-11  Right eye: Mild non-proliferative retinopathy; Left eye: Mild non-proliferative retinopathy
+
+Most recent results before review period:
+  - 2025-11-14  HbA1c: 6.8%
+  - 2025-11-14  eGFR: 82.7 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Galantamine 4 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Naproxen sodium 220 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-02-11)

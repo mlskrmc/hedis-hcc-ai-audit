@@ -1,0 +1,42 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 5c07eb6e   Age: 76   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Essential hypertension (disorder) (onset 1994-08-17)
+  - Osteoarthritis of knee (disorder) (onset 2003-01-27)
+  - Ischemic heart disease (disorder) (onset 2003-10-08)
+  - Polyp of colon (disorder) (onset 2011-08-10)
+  - Recurrent rectal polyp (disorder) (onset 2012-11-01)
+  - Malignant neoplasm of breast (disorder) (onset 2015-09-02)
+  - Osteoporosis (disorder) (onset 2021-01-13)
+  - Laceration of foot (disorder) (onset 2026-03-16)
+  - Laceration - injury (disorder) (onset 2026-03-16)
+
+Visits in review period: 5 (ambulatory 3, wellness 1, emergency 1)
+  - 2026-02-11  wellness: General examination of patient (procedure)
+  - 2026-03-02  ambulatory: Postoperative follow-up visit (procedure)
+  - 2026-03-02  ambulatory: Screening surveillance (regime/therapy)
+  - 2026-03-02  ambulatory: Gynecology service (qualifier value)
+  - 2026-03-16  emergency: Emergency room admission (procedure)
+
+Results in review period:
+  - 2026-02-11  Blood pressure: 106/49 mmHg
+  - 2026-02-11  eGFR: 66.6 mL/min/1.73m2
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-02-05  eGFR: 141.8 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Alendronic acid 10 MG Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Naproxen sodium 220 MG Oral Tablet (stopped 2026-04-12)
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet

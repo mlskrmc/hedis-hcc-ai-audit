@@ -1,0 +1,32 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 5c067ad5   Age: 68   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Prediabetes (finding) (onset 1992-12-29)
+  - Anemia (disorder) (onset 1996-01-02)
+  - Body mass index 30+ - obesity (finding) (onset 2000-10-24)
+  - Essential hypertension (disorder) (onset 2006-11-07)
+  - Metabolic syndrome X (disorder) (onset 2006-11-07)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-02-24  wellness: General examination of patient (procedure)
+  - 2026-03-10  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-02-24  Blood pressure: 116/59 mmHg
+  - 2026-02-24  HbA1c: 6%
+  - 2026-02-24  eGFR: 103.9 mL/min/1.73m2
+  - 2026-02-24  Serum creatinine: 1 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-02-18  HbA1c: 6%
+  - 2025-02-18  eGFR: 103.3 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet

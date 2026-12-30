@@ -1,0 +1,225 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 28cd793c   Age: 65   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Adolescent idiopathic scoliosis (disorder) (onset 1972-02-10)
+  - Prediabetes (finding) (onset 1980-01-23)
+  - Anemia (disorder) (onset 1983-01-26)
+  - Body mass index 30+ - obesity (finding) (onset 1983-01-26)
+  - Chronic sinusitis (disorder) (onset 1994-08-09)
+  - Diabetes mellitus type 2 (disorder) (onset 2007-01-31)
+  - Hypertriglyceridemia (disorder) (onset 2008-02-06)
+  - Hyperlipidemia (disorder) (onset 2008-02-06)
+  - Metabolic syndrome X (disorder) (onset 2008-02-06)
+  - Chronic kidney disease stage 1 (disorder) (onset 2022-04-27)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 2022-04-27)
+  - Chronic kidney disease stage 2 (disorder) (onset 2023-01-04)
+  - Microalbuminuria due to type 2 diabetes mellitus (disorder) (onset 2023-01-04)
+  - Idiopathic atrophic hypothyroidism (disorder) (onset 2024-01-28)
+  - Chronic kidney disease stage 3 (disorder) (onset 2025-05-14)
+  - Proteinuria due to type 2 diabetes mellitus (disorder) (onset 2025-05-14)
+  - Viral sinusitis (disorder) (onset 2026-05-13)
+  - Gingivitis (disorder) (onset 2026-08-12)
+
+Visits in review period: 39 (urgentcare 16, emergency 11, outpatient 9, ambulatory 2, wellness 1)
+  - 2026-10-28  outpatient: Encounter for check up (procedure)
+  - 2026-11-04  outpatient: Encounter for check up (procedure)
+  - 2026-11-11  urgentcare: Urgent care clinic (environment)
+  - 2026-11-18  urgentcare: Urgent care clinic (environment)
+  - 2026-11-25  outpatient: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-09-09  Blood pressure: 131/83 mmHg
+  - 2026-09-23  Blood pressure: 117/76 mmHg
+  - 2026-10-07  Blood pressure: 120/76 mmHg
+  - 2026-10-21  Blood pressure: 113/78 mmHg
+  - 2026-11-04  Blood pressure: 120/77 mmHg
+  - 2026-11-18  Blood pressure: 128/76 mmHg
+  - 2026-01-14  HbA1c: 4.2%
+  - 2026-03-11  HbA1c: 4.2%
+  - 2026-03-18  HbA1c: 4.2%
+  - 2026-03-25  HbA1c: 4.2%
+  - 2026-04-01  HbA1c: 4.2%
+  - 2026-04-08  HbA1c: 4.2%
+  - 2026-04-15  HbA1c: 4.2%
+  - 2026-04-22  HbA1c: 4.2%
+  - 2026-04-29  HbA1c: 4.2%
+  - 2026-05-20  HbA1c: 4.2%
+  - 2026-05-27  HbA1c: 4.2%
+  - 2026-06-03  HbA1c: 4.2%
+  - 2026-06-10  HbA1c: 4.2%
+  - 2026-06-17  HbA1c: 4.2%
+  - 2026-06-24  HbA1c: 4.2%
+  - 2026-07-01  HbA1c: 4.2%
+  - 2026-07-08  HbA1c: 4.2%
+  - 2026-07-15  HbA1c: 4.2%
+  - 2026-07-22  HbA1c: 4.2%
+  - 2026-07-29  HbA1c: 4.2%
+  - 2026-08-05  HbA1c: 4.2%
+  - 2026-08-12  HbA1c: 4.2%
+  - 2026-08-19  HbA1c: 4.2%
+  - 2026-08-26  HbA1c: 4.2%
+  - 2026-09-02  HbA1c: 4.2%
+  - 2026-09-09  HbA1c: 4.2%
+  - 2026-09-16  HbA1c: 4.2%
+  - 2026-09-23  HbA1c: 4.2%
+  - 2026-09-30  HbA1c: 4.2%
+  - 2026-10-07  HbA1c: 4.2%
+  - 2026-10-14  HbA1c: 4.2%
+  - 2026-10-21  HbA1c: 4.2%
+  - 2026-10-28  HbA1c: 4.2%
+  - 2026-11-04  HbA1c: 4.2%
+  - 2026-11-11  HbA1c: 4.2%
+  - 2026-11-18  HbA1c: 4.2%
+  - 2026-11-25  HbA1c: 4.2%
+  - 2026-01-14  eGFR: 32.2 mL/min/1.73m2
+  - 2026-01-14  eGFR: 16.3 mL/min/1.73m2
+  - 2026-03-11  eGFR: 44.7 mL/min/1.73m2
+  - 2026-03-11  eGFR: 28.8 mL/min/1.73m2
+  - 2026-03-18  eGFR: 50.7 mL/min/1.73m2
+  - 2026-03-25  eGFR: 35.4 mL/min/1.73m2
+  - 2026-03-25  eGFR: 26.2 mL/min/1.73m2
+  - 2026-04-01  eGFR: 48.9 mL/min/1.73m2
+  - 2026-04-08  eGFR: 46.8 mL/min/1.73m2
+  - 2026-04-08  eGFR: 26.2 mL/min/1.73m2
+  - 2026-04-15  eGFR: 49 mL/min/1.73m2
+  - 2026-04-22  eGFR: 23.2 mL/min/1.73m2
+  - 2026-04-22  eGFR: 45.3 mL/min/1.73m2
+  - 2026-04-29  eGFR: 37.4 mL/min/1.73m2
+  - 2026-05-20  eGFR: 53.9 mL/min/1.73m2
+  - 2026-05-20  eGFR: 25 mL/min/1.73m2
+  - 2026-05-27  eGFR: 54.3 mL/min/1.73m2
+  - 2026-06-03  eGFR: 57.6 mL/min/1.73m2
+  - 2026-06-03  eGFR: 25.3 mL/min/1.73m2
+  - 2026-06-10  eGFR: 30.6 mL/min/1.73m2
+  - 2026-06-17  eGFR: 38.3 mL/min/1.73m2
+  - 2026-06-17  eGFR: 16.8 mL/min/1.73m2
+  - 2026-06-24  eGFR: 54 mL/min/1.73m2
+  - 2026-07-01  eGFR: 19.5 mL/min/1.73m2
+  - 2026-07-01  eGFR: 48.9 mL/min/1.73m2
+  - 2026-07-08  eGFR: 31.7 mL/min/1.73m2
+  - 2026-07-15  eGFR: 23.1 mL/min/1.73m2
+  - 2026-07-15  eGFR: 35.5 mL/min/1.73m2
+  - 2026-07-22  eGFR: 35.9 mL/min/1.73m2
+  - 2026-07-29  eGFR: 58.5 mL/min/1.73m2
+  - 2026-07-29  eGFR: 25 mL/min/1.73m2
+  - 2026-08-05  eGFR: 35.9 mL/min/1.73m2
+  - 2026-08-12  eGFR: 31.8 mL/min/1.73m2
+  - 2026-08-12  eGFR: 22.2 mL/min/1.73m2
+  - 2026-08-19  eGFR: 34.2 mL/min/1.73m2
+  - 2026-08-26  eGFR: 38.1 mL/min/1.73m2
+  - 2026-08-26  eGFR: 27.4 mL/min/1.73m2
+  - 2026-09-02  eGFR: 51.1 mL/min/1.73m2
+  - 2026-09-09  eGFR: 19.4 mL/min/1.73m2
+  - 2026-09-09  eGFR: 35.7 mL/min/1.73m2
+  - 2026-09-16  eGFR: 37 mL/min/1.73m2
+  - 2026-09-23  eGFR: 21.6 mL/min/1.73m2
+  - 2026-09-23  eGFR: 53.1 mL/min/1.73m2
+  - 2026-09-30  eGFR: 49.3 mL/min/1.73m2
+  - 2026-10-07  eGFR: 44.3 mL/min/1.73m2
+  - 2026-10-07  eGFR: 16.9 mL/min/1.73m2
+  - 2026-10-14  eGFR: 48.4 mL/min/1.73m2
+  - 2026-10-21  eGFR: 46.7 mL/min/1.73m2
+  - 2026-10-21  eGFR: 25.4 mL/min/1.73m2
+  - 2026-10-28  eGFR: 43.2 mL/min/1.73m2
+  - 2026-11-04  eGFR: 52.3 mL/min/1.73m2
+  - 2026-11-04  eGFR: 17.2 mL/min/1.73m2
+  - 2026-11-11  eGFR: 52.9 mL/min/1.73m2
+  - 2026-11-18  eGFR: 15.5 mL/min/1.73m2
+  - 2026-11-18  eGFR: 56.2 mL/min/1.73m2
+  - 2026-11-25  eGFR: 50.8 mL/min/1.73m2
+  - 2026-01-14  Serum creatinine: 2.1 mg/dL
+  - 2026-01-14  Serum creatinine: 5.4 mg/dL
+  - 2026-03-11  Serum creatinine: 1.9 mg/dL
+  - 2026-03-11  Serum creatinine: 3 mg/dL
+  - 2026-03-18  Serum creatinine: 2.1 mg/dL
+  - 2026-03-25  Serum creatinine: 2.1 mg/dL
+  - 2026-03-25  Serum creatinine: 3.3 mg/dL
+  - 2026-04-01  Serum creatinine: 2.1 mg/dL
+  - 2026-04-08  Serum creatinine: 2.1 mg/dL
+  - 2026-04-08  Serum creatinine: 3.3 mg/dL
+  - 2026-04-15  Serum creatinine: 1.9 mg/dL
+  - 2026-04-22  Serum creatinine: 3.8 mg/dL
+  - 2026-04-22  Serum creatinine: 2 mg/dL
+  - 2026-04-29  Serum creatinine: 2 mg/dL
+  - 2026-05-20  Serum creatinine: 2.1 mg/dL
+  - 2026-05-20  Serum creatinine: 3.5 mg/dL
+  - 2026-05-27  Serum creatinine: 1.9 mg/dL
+  - 2026-06-03  Serum creatinine: 2.1 mg/dL
+  - 2026-06-03  Serum creatinine: 3.5 mg/dL
+  - 2026-06-10  Serum creatinine: 2 mg/dL
+  - 2026-06-17  Serum creatinine: 2.1 mg/dL
+  - 2026-06-17  Serum creatinine: 5.2 mg/dL
+  - 2026-06-24  Serum creatinine: 2 mg/dL
+  - 2026-07-01  Serum creatinine: 4.5 mg/dL
+  - 2026-07-01  Serum creatinine: 2 mg/dL
+  - 2026-07-08  Serum creatinine: 2 mg/dL
+  - 2026-07-15  Serum creatinine: 3.8 mg/dL
+  - 2026-07-15  Serum creatinine: 2 mg/dL
+  - 2026-07-22  Serum creatinine: 1.9 mg/dL
+  - 2026-07-29  Serum creatinine: 2 mg/dL
+  - 2026-07-29  Serum creatinine: 3.5 mg/dL
+  - 2026-08-05  Serum creatinine: 1.9 mg/dL
+  - 2026-08-12  Serum creatinine: 2 mg/dL
+  - 2026-08-12  Serum creatinine: 4 mg/dL
+  - 2026-08-19  Serum creatinine: 2 mg/dL
+  - 2026-08-26  Serum creatinine: 2 mg/dL
+  - 2026-08-26  Serum creatinine: 3.2 mg/dL
+  - 2026-09-02  Serum creatinine: 1.9 mg/dL
+  - 2026-09-09  Serum creatinine: 4.5 mg/dL
+  - 2026-09-09  Serum creatinine: 2.1 mg/dL
+  - 2026-09-16  Serum creatinine: 2 mg/dL
+  - 2026-09-23  Serum creatinine: 4.1 mg/dL
+  - 2026-09-23  Serum creatinine: 1.9 mg/dL
+  - 2026-09-30  Serum creatinine: 2 mg/dL
+  - 2026-10-07  Serum creatinine: 1.9 mg/dL
+  - 2026-10-07  Serum creatinine: 5.2 mg/dL
+  - 2026-10-14  Serum creatinine: 2 mg/dL
+  - 2026-10-21  Serum creatinine: 2 mg/dL
+  - 2026-10-21  Serum creatinine: 3.4 mg/dL
+  - 2026-10-28  Serum creatinine: 2 mg/dL
+  - 2026-11-04  Serum creatinine: 2 mg/dL
+  - 2026-11-04  Serum creatinine: 5.1 mg/dL
+  - 2026-11-11  Serum creatinine: 2 mg/dL
+  - 2026-11-18  Serum creatinine: 5.7 mg/dL
+  - 2026-11-18  Serum creatinine: 2.1 mg/dL
+  - 2026-11-25  Serum creatinine: 2.1 mg/dL
+  - 2026-01-14  Urine albumin/creatinine ratio: 56.8 mg/g (A2)
+  - 2026-03-11  Urine albumin/creatinine ratio: 189.1 mg/g (A2)
+  - 2026-03-25  Urine albumin/creatinine ratio: 73.7 mg/g (A2)
+  - 2026-04-08  Urine albumin/creatinine ratio: 108 mg/g (A2)
+  - 2026-04-22  Urine albumin/creatinine ratio: 190.5 mg/g (A2)
+  - 2026-05-20  Urine albumin/creatinine ratio: 229.8 mg/g (A2)
+  - 2026-06-03  Urine albumin/creatinine ratio: 30.9 mg/g (A2)
+  - 2026-06-17  Urine albumin/creatinine ratio: 257.5 mg/g (A2)
+  - 2026-07-01  Urine albumin/creatinine ratio: 176.8 mg/g (A2)
+  - 2026-07-15  Urine albumin/creatinine ratio: 64 mg/g (A2)
+  - 2026-07-29  Urine albumin/creatinine ratio: 196.6 mg/g (A2)
+  - 2026-08-12  Urine albumin/creatinine ratio: 250.4 mg/g (A2)
+  - 2026-08-26  Urine albumin/creatinine ratio: 254.3 mg/g (A2)
+  - 2026-09-09  Urine albumin/creatinine ratio: 33.1 mg/g (A2)
+  - 2026-09-23  Urine albumin/creatinine ratio: 118.5 mg/g (A2)
+  - 2026-10-07  Urine albumin/creatinine ratio: 232.4 mg/g (A2)
+  - 2026-10-21  Urine albumin/creatinine ratio: 40.8 mg/g (A2)
+  - 2026-11-04  Urine albumin/creatinine ratio: 122.4 mg/g (A2)
+  - 2026-11-18  Urine albumin/creatinine ratio: 168.3 mg/g (A2)
+  - 2026-10-21  Urine protein (dipstick): ++
+  - 2026-10-28  Urine protein (dipstick): ++
+  - 2026-11-04  Urine protein (dipstick): ++
+  - 2026-11-11  Urine protein (dipstick): ++
+  - 2026-11-18  Urine protein (dipstick): ++
+  - 2026-11-25  Urine protein (dipstick): ++
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-09-07  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+
+Most recent results before review period:
+  - 2025-12-17  HbA1c: 4.2%
+  - 2025-12-17  eGFR: 20.4 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR Metformin hydrochloride 500 MG Extended Release Oral Tablet
+  - Levothyroxine Sodium 0.075 MG Oral Tablet
+  - Simvastatin 10 MG Oral Tablet
+  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]

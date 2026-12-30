@@ -1,0 +1,33 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 01d30c3c   Age: 65   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Prediabetes (finding) (onset 1995-08-12)
+  - Chronic sinusitis (disorder) (onset 1999-11-08)
+  - Anemia (disorder) (onset 2003-06-07)
+  - Alcoholism (disorder) (onset 2015-06-20)
+  - Essential hypertension (disorder) (onset 2016-06-25)
+
+Visits in review period: 2 (ambulatory 1, wellness 1)
+  - 2026-06-03  ambulatory: Encounter for check up (procedure)
+  - 2026-08-22  wellness: General examination of patient (procedure)
+
+Results in review period:
+  - 2026-08-22  Blood pressure: 125/75 mmHg
+  - 2026-08-22  HbA1c: 6%
+  - 2026-08-22  eGFR: 92.9 mL/min/1.73m2
+  - 2026-08-22  Serum creatinine: 0.9 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-11-01  HbA1c: 5.9%
+  - 2025-11-01  eGFR: 118.5 mL/min/1.73m2
+
+Medications active during review period:
+  - Sertraline 100 MG Oral Tablet
+  - acetaminophen 300 MG / hydrocodone bitartrate 10 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet

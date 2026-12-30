@@ -1,0 +1,33 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 0a7cef6e   Age: 46   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Anemia (disorder) (onset 2020-04-11)
+  - Prediabetes (finding) (onset 2020-04-11)
+  - Body mass index 30+ - obesity (finding) (onset 2020-04-11)
+  - Essential hypertension (disorder) (onset 2022-04-16)
+  - Viral sinusitis (disorder) (onset 2026-02-06)
+  - Metabolic syndrome X (disorder) (onset 2026-05-09)
+  - Gingivitis (disorder) (onset 2026-05-09)
+
+Visits in review period: 3 (ambulatory 2, wellness 1)
+  - 2026-02-06  ambulatory: Encounter for symptom (procedure)
+  - 2026-05-09  wellness: General examination of patient (procedure)
+  - 2026-05-23  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-05-09  Blood pressure: 117/80 mmHg
+  - 2026-05-09  HbA1c: 6%
+  - 2026-05-09  eGFR: 120.7 mL/min/1.73m2
+  - 2026-05-09  Serum creatinine: 1.3 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-05-03  HbA1c: 6%
+  - 2025-05-03  eGFR: 120.4 mL/min/1.73m2
+
+Medications active during review period:
+  - amLODIPine 2.5 MG Oral Tablet

@@ -1,0 +1,49 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 349807ce   Age: 82   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Chronic sinusitis (disorder) (onset 1968-12-29)
+  - Malignant neoplasm of breast (disorder) (onset 1977-01-06)
+  - Sepsis (disorder) (onset 1978-03-30)
+  - Prediabetes (finding) (onset 1978-05-16)
+  - Osteoarthritis of knee (disorder) (onset 1988-08-29)
+  - Chronic pain (finding) (onset 2010-09-14)
+  - Ischemic heart disease (disorder) (onset 2013-06-18)
+  - Diabetes mellitus type 2 (disorder) (onset 2016-07-05)
+  - Hypertriglyceridemia (disorder) (onset 2017-07-11)
+  - Metabolic syndrome X (disorder) (onset 2017-07-11)
+  - Hyperlipidemia (disorder) (onset 2020-07-28)
+  - Gingivitis (disorder) (onset 2026-09-01)
+  - Primary dental caries (disorder) (onset 2026-09-15)
+
+Visits in review period: 6 (ambulatory 5, wellness 1)
+  - 2026-09-09  ambulatory: Follow-up encounter (procedure)
+  - 2026-09-16  ambulatory: Encounter for check up (procedure)
+  - 2026-10-18  ambulatory: Postoperative follow-up visit (procedure)
+  - 2026-10-18  ambulatory: Screening surveillance (regime/therapy)
+  - 2026-10-18  ambulatory: Gynecology service (qualifier value)
+
+Results in review period:
+  - 2026-09-02  Blood pressure: 108/73 mmHg
+  - 2026-09-02  HbA1c: 6.6%
+  - 2026-09-02  eGFR: 74.9 mL/min/1.73m2
+  - 2026-09-09  eGFR: 81.6 mL/min/1.73m2
+  - 2026-09-02  Serum creatinine: 0.5 mg/dL
+  - 2026-09-09  Serum creatinine: 2.9 mg/dL
+  - 2026-09-02  Urine albumin/creatinine ratio: 1.4 mg/g (A1)
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-08-27  HbA1c: 6.6%
+  - 2025-08-28  eGFR: 73.6 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 10 MG Oral Tablet
+  - Simvastatin 20 MG Oral Tablet
+  - ferrous sulfate 325 MG Oral Tablet

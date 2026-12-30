@@ -1,0 +1,29 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 28f3241e   Age: 57   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Chronic sinusitis (disorder) (onset 1994-06-11)
+  - Body mass index 30+ - obesity (finding) (onset 2009-09-10)
+  - Essential hypertension (disorder) (onset 2017-09-28)
+  - Prediabetes (finding) (onset 2022-10-27)
+
+Visits in review period: 1 (wellness 1)
+  - 2026-11-19  wellness: General examination of patient (procedure)
+
+Results in review period:
+  - 2026-11-19  Blood pressure: 135/105 mmHg
+  - 2026-11-19  HbA1c: 6.1%
+  - 2026-11-19  eGFR: 122.6 mL/min/1.73m2
+  - 2026-11-19  Serum creatinine: 0.8 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-11-13  HbA1c: 6%
+  - 2025-11-13  eGFR: 76.4 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Vitamin B12 5 MG/ML Injectable Solution

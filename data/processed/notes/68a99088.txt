@@ -1,0 +1,34 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 68a99088   Age: 49   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Chronic low back pain (finding) (onset 2014-02-03)
+  - Chronic pain (finding) (onset 2014-02-03)
+  - Sleep disorder (disorder) (onset 2015-11-17)
+  - Obstructive sleep apnea syndrome (disorder) (onset 2015-12-15)
+  - Essential hypertension (disorder) (onset 2017-03-04)
+  - Gingivitis (disorder) (onset 2026-04-25)
+
+Visits in review period: 3 (wellness 1, ambulatory 1, outpatient 1)
+  - 2026-04-25  wellness: General examination of patient (procedure)
+  - 2026-05-09  ambulatory: Encounter for check up (procedure)
+  - 2026-07-20  outpatient: Consultation for treatment (procedure)
+
+Results in review period:
+  - 2026-04-25  Blood pressure: 129/73 mmHg
+  - 2026-04-25  eGFR: 88.8 mL/min/1.73m2
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-04-19  eGFR: 79.8 mL/min/1.73m2
+
+Medications active during review period:
+  - Abuse-Deterrent 12 HR Oxycodone Hydrochloride 10 MG Extended Release Oral Tablet [Oxycontin]
+  - Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet
+  - {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Camila 28 Day] (stopped 2026-07-20)
+  - {28 (norethindrone 0.35 MG Oral Tablet) } Pack [Jolivette 28 Day]

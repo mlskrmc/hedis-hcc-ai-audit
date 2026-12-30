@@ -1,0 +1,45 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 7222e6b9   Age: 65   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Prediabetes (finding) (onset 1992-05-31)
+  - Body mass index 30+ - obesity (finding) (onset 2001-03-25)
+  - Osteoarthritis of knee (disorder) (onset 2007-08-03)
+  - Chronic pain (finding) (onset 2014-02-04)
+  - Chronic neck pain (finding) (onset 2014-02-04)
+  - Chronic low back pain (finding) (onset 2014-02-04)
+  - Diabetes mellitus type 2 (disorder) (onset 2022-05-22)
+  - Hypertriglyceridemia (disorder) (onset 2023-02-05)
+  - Hyperlipidemia (disorder) (onset 2023-02-05)
+  - Metabolic syndrome X (disorder) (onset 2023-02-05)
+  - Essential hypertension (disorder) (onset 2023-05-28)
+
+Visits in review period: 3 (ambulatory 2, wellness 1)
+  - 2026-02-25  ambulatory: Follow-up encounter (procedure)
+  - 2026-05-06  ambulatory: Ophthalmic examination and evaluation (procedure)
+  - 2026-06-14  wellness: General examination of patient (procedure)
+
+Results in review period:
+  - 2026-06-14  Blood pressure: 102/69 mmHg
+  - 2026-06-14  HbA1c: 6.9%
+  - 2026-02-25  eGFR: 67.1 mL/min/1.73m2
+  - 2026-06-14  eGFR: 100.3 mL/min/1.73m2
+  - 2026-02-25  Serum creatinine: 2.7 mg/dL
+  - 2026-06-14  Serum creatinine: 0.7 mg/dL
+  - 2026-06-14  Urine albumin/creatinine ratio: 4.9 mg/g (A1)
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2025-05-11  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+  - 2026-05-06  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+
+Most recent results before review period:
+  - 2025-06-08  HbA1c: 6.9%
+  - 2025-06-08  eGFR: 76.9 mL/min/1.73m2
+
+Medications active during review period:
+  - Acetaminophen 300 MG / Codeine Phosphate 15 MG Oral Tablet
+  - Simvastatin 10 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-05-06)

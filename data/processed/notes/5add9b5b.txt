@@ -1,0 +1,86 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 5add9b5b   Age: 73   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Anemia (disorder) (onset 1974-04-18)
+  - Prediabetes (finding) (onset 1974-04-18)
+  - Chronic sinusitis (disorder) (onset 1974-12-29)
+  - Essential hypertension (disorder) (onset 1981-08-20)
+  - Chronic kidney disease stage 1 (disorder) (onset 1991-08-29)
+  - Disorder of kidney due to diabetes mellitus (disorder) (onset 1991-08-29)
+  - Microalbuminuria due to type 2 diabetes mellitus (disorder) (onset 1994-11-03)
+  - Chronic kidney disease stage 2 (disorder) (onset 1994-11-03)
+  - Body mass index 30+ - obesity (finding) (onset 1994-11-03)
+  - Metabolic syndrome X (disorder) (onset 1995-11-09)
+  - Aortic valve regurgitation (disorder) (onset 1998-05-31)
+  - Chronic kidney disease stage 3 (disorder) (onset 2005-05-19)
+  - Proteinuria due to type 2 diabetes mellitus (disorder) (onset 2005-05-19)
+  - Ischemic heart disease (disorder) (onset 2015-06-18)
+  - Loss of teeth (disorder) (onset 2016-03-31)
+  - Polyp of colon (disorder) (onset 2018-07-26)
+  - Recurrent rectal polyp (disorder) (onset 2019-08-26)
+  - Gingivitis (disorder) (onset 2026-05-07)
+  - Gingival disease (disorder) (onset 2026-08-06)
+
+Visits in review period: 8 (outpatient 4, ambulatory 3, wellness 1)
+  - 2026-05-08  wellness: General examination of patient (procedure)
+  - 2026-05-22  ambulatory: Encounter for check up (procedure)
+  - 2026-07-24  outpatient: Encounter for check up (procedure)
+  - 2026-08-07  ambulatory: Encounter for check up (procedure)
+  - 2026-11-20  outpatient: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-01-30  Blood pressure: 86/42 mmHg
+  - 2026-02-27  Blood pressure: 85/43 mmHg
+  - 2026-05-08  Blood pressure: 86/42 mmHg
+  - 2026-07-24  Blood pressure: 86/46 mmHg
+  - 2026-11-20  Blood pressure: 91/44 mmHg
+  - 2026-01-30  HbA1c: 3.1%
+  - 2026-02-27  HbA1c: 2.8%
+  - 2026-05-08  HbA1c: 3.2%
+  - 2026-07-24  HbA1c: 3.2%
+  - 2026-11-20  HbA1c: 3%
+  - 2026-01-30  eGFR: 36.9 mL/min/1.73m2
+  - 2026-01-30  eGFR: 15.9 mL/min/1.73m2
+  - 2026-02-27  eGFR: 43.7 mL/min/1.73m2
+  - 2026-02-27  eGFR: 28.3 mL/min/1.73m2
+  - 2026-05-08  eGFR: 48.4 mL/min/1.73m2
+  - 2026-05-08  eGFR: 20.4 mL/min/1.73m2
+  - 2026-07-24  eGFR: 48.7 mL/min/1.73m2
+  - 2026-07-24  eGFR: 27.1 mL/min/1.73m2
+  - 2026-11-20  eGFR: 39.7 mL/min/1.73m2
+  - 2026-11-20  eGFR: 20.3 mL/min/1.73m2
+  - 2026-01-30  Serum creatinine: 2 mg/dL
+  - 2026-01-30  Serum creatinine: 6.3 mg/dL
+  - 2026-02-27  Serum creatinine: 2 mg/dL
+  - 2026-02-27  Serum creatinine: 3.5 mg/dL
+  - 2026-05-08  Serum creatinine: 2 mg/dL
+  - 2026-05-08  Serum creatinine: 4.9 mg/dL
+  - 2026-07-24  Serum creatinine: 2 mg/dL
+  - 2026-07-24  Serum creatinine: 3.7 mg/dL
+  - 2026-11-20  Serum creatinine: 2.1 mg/dL
+  - 2026-11-20  Serum creatinine: 4.9 mg/dL
+  - 2026-01-30  Urine protein (dipstick): ++
+  - 2026-02-27  Urine protein (dipstick): ++
+  - 2026-05-08  Urine protein (dipstick): ++
+  - 2026-07-24  Urine protein (dipstick): ++
+  - 2026-11-20  Urine protein (dipstick): ++
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-11-28  HbA1c: 3.3%
+  - 2025-11-28  eGFR: 20.1 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Clopidogrel 75 MG Oral Tablet
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - aspirin 81 MG Oral Capsule [Vazalore]
+  - insulin isophane  human 70 UNT/ML / insulin  regular  human 30 UNT/ML Injectable Suspension [Humulin]
+  - lisinopril 10 MG Oral Tablet

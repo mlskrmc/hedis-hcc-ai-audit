@@ -1,0 +1,40 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 7b266ed4   Age: 55   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Essential hypertension (disorder) (onset 2013-08-29)
+  - Chronic neck pain (finding) (onset 2014-02-01)
+  - Chronic low back pain (finding) (onset 2014-02-01)
+  - Chronic pain (finding) (onset 2014-02-01)
+  - Ischemic heart disease (disorder) (onset 2014-09-04)
+  - Prediabetes (finding) (onset 2014-09-04)
+  - Body mass index 30+ - obesity (finding) (onset 2017-09-21)
+  - Metabolic syndrome X (disorder) (onset 2022-10-20)
+  - Gingivitis (disorder) (onset 2026-11-12)
+
+Visits in review period: 3 (ambulatory 2, wellness 1)
+  - 2026-08-19  ambulatory: Encounter for check up (procedure)
+  - 2026-11-12  wellness: General examination of patient (procedure)
+  - 2026-11-26  ambulatory: Encounter for check up (procedure)
+
+Results in review period:
+  - 2026-11-12  Blood pressure: 99/64 mmHg
+  - 2026-11-12  HbA1c: 6.3%
+  - 2026-11-12  eGFR: 61.4 mL/min/1.73m2
+  - 2026-11-12  Serum creatinine: 1.2 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-11-06  HbA1c: 5.9%
+  - 2025-11-06  eGFR: 92.5 mL/min/1.73m2
+
+Medications active during review period:
+  - 24 HR metoprolol succinate 100 MG Extended Release Oral Tablet
+  - Acetaminophen 325 MG / Oxycodone Hydrochloride 10 MG Oral Tablet [Percocet]
+  - Clopidogrel 75 MG Oral Tablet
+  - Nitroglycerin 0.4 MG/ACTUAT Mucosal Spray
+  - Simvastatin 20 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet

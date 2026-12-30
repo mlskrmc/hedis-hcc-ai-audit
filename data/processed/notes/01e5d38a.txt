@@ -1,0 +1,39 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 01e5d38a   Age: 51   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Chronic sinusitis (disorder) (onset 1984-07-19)
+  - Anemia (disorder) (onset 2003-12-26)
+  - Prediabetes (finding) (onset 2003-12-26)
+  - Body mass index 30+ - obesity (finding) (onset 2015-10-23)
+  - Hyperlipidemia (disorder) (onset 2025-10-17)
+  - Metabolic syndrome X (disorder) (onset 2026-10-23)
+  - Diabetes mellitus type 2 (disorder) (onset 2026-10-23)
+  - Primary dental caries (disorder) (onset 2026-11-06)
+
+Visits in review period: 4 (ambulatory 3, wellness 1)
+  - 2026-10-23  wellness: General examination of patient (procedure)
+  - 2026-11-06  ambulatory: Encounter for check up (procedure)
+  - 2026-11-07  ambulatory: Follow-up encounter (procedure)
+  - 2026-11-20  ambulatory: Ophthalmic examination and evaluation (procedure)
+
+Results in review period:
+  - 2026-10-23  Blood pressure: 117/92 mmHg
+  - 2026-10-23  HbA1c: 7.1%
+  - 2026-10-23  eGFR: 145.1 mL/min/1.73m2
+  - 2026-11-07  eGFR: 86 mL/min/1.73m2
+  - 2026-10-23  Serum creatinine: 1 mg/dL
+  - 2026-11-07  Serum creatinine: 2.8 mg/dL
+  - 2026-10-23  Urine albumin/creatinine ratio: 9.1 mg/g (A1)
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - 2026-11-20  Right eye: No apparent retinopathy; Left eye: No apparent retinopathy
+
+Most recent results before review period:
+  - 2025-10-17  HbA1c: 6.3%
+  - 2025-10-17  eGFR: 80 mL/min/1.73m2
+
+Medications active during review period:
+  - Simvastatin 10 MG Oral Tablet
+  - tropicamide 5 MG/ML Ophthalmic Solution (stopped 2026-11-20)

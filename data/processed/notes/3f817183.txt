@@ -1,0 +1,31 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 3f817183   Age: 79   Sex: F
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Essential hypertension (disorder) (onset 1984-09-02)
+  - Osteoarthritis of knee (disorder) (onset 1997-03-31)
+  - Hyperlipidemia (disorder) (onset 2020-03-22)
+
+Visits in review period: 2 (wellness 1, ambulatory 1)
+  - 2026-04-26  wellness: General examination of patient (procedure)
+  - 2026-05-05  ambulatory: Follow-up encounter (procedure)
+
+Results in review period:
+  - 2026-04-26  Blood pressure: 130/77 mmHg
+  - 2026-04-26  eGFR: 98.8 mL/min/1.73m2
+  - 2026-05-05  eGFR: 84.3 mL/min/1.73m2
+  - 2026-05-05  Serum creatinine: 3.2 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-05-05  eGFR: 86.9 mL/min/1.73m2
+
+Medications active during review period:
+  - Hydrochlorothiazide 25 MG Oral Tablet
+  - Naproxen sodium 220 MG Oral Tablet
+  - Simvastatin 10 MG Oral Tablet
+  - amLODIPine 2.5 MG Oral Tablet
+  - lisinopril 10 MG Oral Tablet

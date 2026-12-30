@@ -1,0 +1,31 @@
+SYNTHETIC CHART SUMMARY (generated from Synthea - not a real patient)
+Patient: 3a1d87f8   Age: 54   Sex: M
+Review period: 2026-01-01 to 2026-11-30
+
+Problem list (active during review period):
+  - Body mass index 30+ - obesity (finding) (onset 1994-06-29)
+  - Essential hypertension (disorder) (onset 2012-05-02)
+  - Chronic low back pain (finding) (onset 2014-01-31)
+  - Chronic pain (finding) (onset 2014-01-31)
+  - Alcoholism (disorder) (onset 2015-05-20)
+  - Prediabetes (finding) (onset 2026-07-22)
+  - Metabolic syndrome X (disorder) (onset 2026-07-22)
+
+Visits in review period: 1 (wellness 1)
+  - 2026-07-22  wellness: General examination of patient (procedure)
+
+Results in review period:
+  - 2026-07-22  Blood pressure: 137/98 mmHg
+  - 2026-07-22  HbA1c: 6%
+  - 2026-07-22  eGFR: 100.7 mL/min/1.73m2
+  - 2026-07-22  Serum creatinine: 1.2 mg/dL
+
+Diabetic eye exams (ophthalmoscopy), review period and prior year:
+  - none recorded
+
+Most recent results before review period:
+  - 2025-07-16  eGFR: 83.1 mL/min/1.73m2
+
+Medications active during review period:
+  - Acetaminophen 325 MG Oral Tablet [Tylenol]
+  - lisinopril 10 MG Oral Tablet
